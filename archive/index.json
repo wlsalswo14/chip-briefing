@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-03T06:46:49+09:00",
+  "updated_at": "2026-12-04T06:41:07+09:00",
   "items": [
+    {
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T06:41:07+09:00",
+      "file": "archive/2026-12-04.json",
+      "article_count": 85,
+      "top_headline": "한미반도체, 미국 IR서 HBM4·CoWoS TC본더 전략 설명"
+    },
     {
       "date": "2026-12-03",
       "generated_at": "2026-12-03T06:46:49+09:00",
