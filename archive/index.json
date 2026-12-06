@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-05T21:18:26+09:00",
+  "updated_at": "2026-12-06T11:12:19+09:00",
   "items": [
+    {
+      "date": "2026-12-06",
+      "generated_at": "2026-12-06T11:12:19+09:00",
+      "file": "archive/2026-12-06.json",
+      "article_count": 48,
+      "top_headline": "CoreWeave, GPU 담보 대출 43억 달러 조건 확정…AI 인프라 확장 자금 조달 - Investing.com 한국어"
+    },
     {
       "date": "2026-12-05",
       "generated_at": "2026-12-05T21:18:26+09:00",
