@@ -1,8 +1,13 @@
 {
   "schema_version": 13,
-  "generated_at": "2027-01-02T08:32:56+09:00",
+  "generated_at": "2027-01-02T10:31:32+09:00",
   "daily_summary": "차세대 HBM 양산 경쟁이 치열해요.",
   "summary_article_ids": [
+    "art-5fd00ecc732068",
+    "art-87211cbe2c1a69",
+    "art-d682e9f4aab499",
+    "art-2a4e081fb55c11",
+    "art-9ca5d9a1c8602f",
     "art-4d6e99d2a35947",
     "art-7d0ce018385268",
     "art-8d2bf8dca03ed4",
@@ -10,9 +15,8 @@
     "art-37d6b63b1afb4e",
     "art-ade485c090b4e9",
     "art-8800002cc50818",
+    "art-e285d0b109e64d",
     "art-d255576f22e8bc",
-    "art-ddfa6011d60e36",
-    "art-8b1b006ffbf519",
     "art-f2fe25fce58179",
     "art-500609b8e82358",
     "art-4c26cfa0d11616",
@@ -20,89 +24,87 @@
     "art-e9e8da1a42e67e",
     "art-083b781deb9b1a",
     "art-311ae94eb07b53",
-    "art-30119d656df86d",
+    "art-e2e6b46d544642",
     "art-bc54ed7b655143",
     "art-03bf94cd9e3092",
-    "art-06f4aac086b4c7",
-    "art-9d1afd70460be3",
+    "art-348ffe978336c1",
+    "art-9297424f921f69",
     "art-a9793126b48ff7",
     "art-2f7d6a466c7fbf",
     "art-65ce4e11e95e69",
     "art-5661d4503306c3",
     "art-010a404522ce10",
     "art-97b0569e7cd7d3",
-    "art-1b2cb5edd9f577",
     "art-b0148132151f8f",
     "art-2c71cf3c00f198",
     "art-85eac006953ea5",
-    "art-087e14720e7273",
     "art-9d7ed36e93f994",
     "art-4752599c7613d1",
     "art-3089b78602568c",
     "art-e28e24b5ff16cb",
     "art-503448894ba19b",
-    "art-c1eabd68f36b8b",
-    "art-9cee95f0b4dd85",
-    "art-0b5f78145e3c87",
-    "art-9679552f6b5451",
-    "art-0c0328d286ccdf",
+    "art-150a2e0cb57ebd",
+    "art-58c9d65c245e7c",
+    "art-1a7576727410a5",
+    "art-a9fcafe8c6f0ea",
+    "art-d277c4d310a72b",
     "art-d312a3c4da09f8",
     "art-457080fb9cebaf",
+    "art-0edab8dd4d30f7",
     "art-657a295cf4ee5f",
-    "art-b9fe11111e30be"
+    "art-b9fe11111e30be",
+    "art-1584062942bafc"
   ],
   "headline_article_ids": [
-    "art-0edab8dd4d30f7",
     "art-0206df5769139d",
-    "art-e285d0b109e64d",
-    "art-e2e6b46d544642",
-    "art-b9753bb044cf44",
+    "art-0f7e4d67be8ca6",
+    "art-32a4db74b1ca40",
+    "art-37d157676db36f",
+    "art-c2f15501f87bfc",
+    "art-1e54969d2faf52",
     "art-d698a226532367",
     "art-de9d6c6cc7894a",
+    "art-1b2cb5edd9f577",
     "art-88ca791b79bd8a",
     "art-597e9908e1e066",
     "art-aa4ae31fb49e2b",
+    "art-eba7e447a6a1ac",
+    "art-d9841ee5b8ebdd",
     "art-840011151bc121",
     "art-36d8bcb59202e0",
     "art-064f8821399580",
     "art-abe53e97300f4b",
-    "art-da7111b6d91491",
-    "art-c76dfc8898ce26",
-    "art-d453dab639970f",
-    "art-6e4a38b01c7abd",
-    "art-89ff0f8c0eecd2",
-    "art-f1e1a6d17278fc",
+    "art-95bb7c0affd645",
     "art-a5a219b7ddd9c2",
+    "art-4ba0dc31157418",
     "art-052dca2ce2c06b",
-    "art-ee277283e51351",
-    "art-a9068a71b20d34",
-    "art-63281f07c5f276"
+    "art-ee277283e51351"
   ],
   "daily_summary_article_ids": [
+    "art-5fd00ecc732068",
+    "art-87211cbe2c1a69",
+    "art-d682e9f4aab499",
+    "art-2a4e081fb55c11",
+    "art-9ca5d9a1c8602f",
     "art-4d6e99d2a35947",
     "art-7d0ce018385268",
     "art-8d2bf8dca03ed4",
     "art-32dda26e7dc8a6",
-    "art-37d6b63b1afb4e",
-    "art-ade485c090b4e9",
-    "art-8800002cc50818",
-    "art-d255576f22e8bc",
-    "art-ddfa6011d60e36",
-    "art-8b1b006ffbf519"
+    "art-37d6b63b1afb4e"
   ],
-  "community_summary": "삼성전자의 HBM4 퀄테스트 실패 보도와 그 진위 여부를 둘러싼 논란이 주요하게 다뤄졌습니다.\n해당 보도의 신뢰성에 의문을 제기하며 비판적인 반응을 보이는 모습이 나타납니다.\nARM 투자 전략과 AI 모델의 반도체 설계 수익 구조 변화에 대한 분석적인 시각이 나타남.\n삼성전자 및 엔비디아 관련 최신 업계 동향과 AI 데이터센터 인프라 채용 정보가 공유됨.\n중국 반도체 규제와 CXMT의 HBM 추격에 따른 지정학적 리스크 및 제재 필요성에 대한 우려가 나타납니다.\n또한 ASML, 자이스 등 핵심 장비 공급망의 중요성과 한일 소부장 협력 모델에 대한 정보 공유가 이루어지고 있습니다.",
-  "community_sentiment": "삼성전자의 HBM4 퀄테스트 실패 보도와 그 진위 여부를 둘러싼 논란이 주요하게 다뤄졌습니다.\n해당 보도의 신뢰성에 의문을 제기하며 비판적인 반응을 보이는 모습이 나타납니다.\nARM 투자 전략과 AI 모델의 반도체 설계 수익 구조 변화에 대한 분석적인 시각이 나타남.\n삼성전자 및 엔비디아 관련 최신 업계 동향과 AI 데이터센터 인프라 채용 정보가 공유됨.\n중국 반도체 규제와 CXMT의 HBM 추격에 따른 지정학적 리스크 및 제재 필요성에 대한 우려가 나타납니다.\n또한 ASML, 자이스 등 핵심 장비 공급망의 중요성과 한일 소부장 협력 모델에 대한 정보 공유가 이루어지고 있습니다.",
+  "community_summary": "엔비디아의 독점 체제에 맞선 구글, AMD, 메타 등 빅테크 기업들의 자체 AI 칩 설계 경쟁과 HBM 시장의 변화가 주요 화두입니다.\n이러한 설계 경쟁 심화가 삼성전자와 SK하이닉스 등 국내 메모리 기업들에게 새로운 고객 확보 및 성장 기회가 될 것이라는 긍정적 전망과 HBM 퀄테스트 루머에 대한 민감한 반응이 공존합니다.\nArm의 설계 역량을 기반으로 한 AI 투자 전략과 반도체 설계 산업의 수익 구조 변화에 대한 분석이 주를 이룹니다.\nAI 기술이 반도체 설계 분야의 비즈니스 모델과 산업 생태계에 미치는 영향에 주목하는 반응이 나타납니다.\n중국의 HBM 기술 추격과 반도체 규제로 인한 지정학적 위기감 및 갈등 가능성이 주요하게 논의되고 있습니다.\n동시에 ASML과 자이스 등 글로벌 반도체 공급망 내 핵심 장비 기업들의 독보적인 기술력에 주목하는 반응이 나타납니다.",
+  "community_sentiment": "엔비디아의 독점 체제에 맞선 구글, AMD, 메타 등 빅테크 기업들의 자체 AI 칩 설계 경쟁과 HBM 시장의 변화가 주요 화두입니다.\n이러한 설계 경쟁 심화가 삼성전자와 SK하이닉스 등 국내 메모리 기업들에게 새로운 고객 확보 및 성장 기회가 될 것이라는 긍정적 전망과 HBM 퀄테스트 루머에 대한 민감한 반응이 공존합니다.\nArm의 설계 역량을 기반으로 한 AI 투자 전략과 반도체 설계 산업의 수익 구조 변화에 대한 분석이 주를 이룹니다.\nAI 기술이 반도체 설계 분야의 비즈니스 모델과 산업 생태계에 미치는 영향에 주목하는 반응이 나타납니다.\n중국의 HBM 기술 추격과 반도체 규제로 인한 지정학적 위기감 및 갈등 가능성이 주요하게 논의되고 있습니다.\n동시에 ASML과 자이스 등 글로벌 반도체 공급망 내 핵심 장비 기업들의 독보적인 기술력에 주목하는 반응이 나타납니다.",
   "community_top10_ids": [
     "art-eef5a2d9d33e41",
-    "art-ca292bf2278ce6",
-    "art-b51f36ebaa81ff",
-    "art-bf4b41f8c052b5",
-    "art-1b7b876b8771fa",
+    "art-59018b6ba15285",
+    "art-a4d75c60b709cb",
+    "art-756f4ed3bca549",
     "art-77b7a79f3f2845",
     "art-57bd6506b8ee46",
     "art-3c6bf2d539d193",
-    "art-756f4ed3bca549",
-    "art-ab9fa88c76d328"
+    "art-ca292bf2278ce6",
+    "art-b51f36ebaa81ff",
+    "art-bf4b41f8c052b5"
   ],
   "briefing_title": "칩 브리핑",
   "sectors": [
@@ -115,33 +117,33 @@
   ],
   "collector": {
     "name": "collect_news.py",
-    "source_count": 72,
-    "candidate_count": 76,
+    "source_count": 74,
+    "candidate_count": 78,
     "community_count": 10,
     "sector_target": 10,
-    "summary_target": 49,
-    "summary_count": 47,
-    "headline_count": 25,
+    "summary_target": 53,
+    "summary_count": 51,
+    "headline_count": 23,
     "sector_candidate_counts": {
-      "설계": 8,
-      "공정": 19,
-      "소자": 16,
+      "설계": 10,
+      "공정": 18,
+      "소자": 15,
       "패키징": 4,
-      "신제품/발표": 7,
+      "신제품/발표": 9,
       "실적/투자/정책/인사": 22
     },
     "sector_summary_counts": {
-      "설계": 8,
+      "설계": 10,
       "공정": 10,
       "소자": 10,
       "패키징": 4,
-      "신제품/발표": 5,
+      "신제품/발표": 7,
       "실적/투자/정책/인사": 10
     },
     "sector_headline_counts": {
       "설계": 0,
-      "공정": 9,
-      "소자": 6,
+      "공정": 8,
+      "소자": 5,
       "패키징": 0,
       "신제품/발표": 0,
       "실적/투자/정책/인사": 10
@@ -155,10 +157,16 @@
     "health": {
       "status": "degraded",
       "reasons": [
-        "47 of 49 detailed summaries ready"
+        "51 of 53 detailed summaries ready"
       ]
     },
     "logs": [
+      "naver ok: Naver Cafe Search EUV High NA (50)",
+      "naver ok: Naver Cafe Search 2나노 공정 GAA (50)",
+      "naver ok: Naver Cafe Search AI 반도체 ASIC NPU (50)",
+      "naver ok: Naver Cafe Search 삼성전자 파운드리 (50)",
+      "naver ok: Naver Cafe Search SK하이닉스 HBM (50)",
+      "naver ok: Naver Cafe Search TSMC 패키징 (50)",
       "naver ok: Naver Cafe Search ASML EUV (50)",
       "naver ok: Naver Cafe Search 반도체 신제품 칩 소프트웨어 AI 서버 발표 (50)",
       "naver ok: Naver Cafe Search 반도체 실적 영업이익 가이던스 (50)",
@@ -198,28 +206,23 @@
       "reddit skip: REDDIT_DATA_API_APPROVED is not true",
       "x skip: disabled by configuration; Reddit-only community mode",
       "community history dedupe: skipped 20 estimated-date items seen in prior 7 days",
-      "window filter: 124 of 3148 collected news rows inside 24h",
-      "topic dedupe: kept 76/93, dropped 17 duplicate stories",
-      "sector candidates: 설계=8, 공정=19, 소자=16, 패키징=4, 신제품/발표=7, 실적/투자/정책/인사=22",
-      "keyword filter: kept 76/124, dropped 31 zero-score",
-      "cache load: 53 summaries by id, 53 by headline",
-      "llm skip article: SK하이닉스 , 21조원 노광장비 확보…AI 메모리 수요 자신감 (HTTPError)",
-      "llm skip article: [2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다 (HTTPError)",
-      "llm skip article: [재계 핫이슈] 최태원과 젠슨 황의 ‘동맹의 역설’…이재용의 HBM 역전 기회 (TimeoutError)",
-      "llm skip article: '없어서 못 팔던' 삼성 중고 D램…中서 가격 60% 넘게 급락 (HTTPError)",
-      "llm skip article: 스마트폰 넘어 냉장고·세탁기까지… 샤오미, 인도서 삼성·LG에 도전 (HTTPError)",
-      "llm skip article: [2027 세계 경제안보 질서 대전환⑥] 미국과 중국, 서로 등 돌릴수록 한... (HTTPError)",
-      "detailed summary target: 47/49 (eligible 74)",
-      "sector summary 설계: 8/8",
+      "window filter: 122 of 3146 collected news rows inside 24h",
+      "topic dedupe: kept 78/88, dropped 10 duplicate stories",
+      "sector candidates: 설계=10, 공정=18, 소자=15, 패키징=4, 신제품/발표=9, 실적/투자/정책/인사=22",
+      "keyword filter: kept 78/122, dropped 34 zero-score",
+      "cache load: 47 summaries by id, 47 by headline",
+      "llm skip article: 폰값은 뛰고 신기능은 주춤…새해 스마트폰 경쟁 달라진다 (TimeoutError)",
+      "llm skip article: 반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여... (HTTPError)",
+      "detailed summary target: 51/53 (eligible 76)",
+      "sector summary 설계: 10/10",
       "sector summary 공정: 10/10",
       "sector summary 소자: 10/10",
       "sector summary 패키징: 4/4",
-      "sector summary 신제품/발표: 5/7",
+      "sector summary 신제품/발표: 7/9",
       "sector summary 실적/투자/정책/인사: 10/10",
-      "llm ok: summarized 43 articles, reused 4 cached summaries, attempted 49 candidates",
-      "top10 images: stored 45, no image for 2 (of 47)",
-      "community photo filter: excluded 5 items",
-      "community post skip: dcinside (HTTPError)",
+      "llm ok: summarized 16 articles, reused 35 cached summaries, attempted 18 candidates",
+      "top10 images: stored 49, no image for 2 (of 51)",
+      "community photo filter: excluded 4 items",
       "community post skip: dcinside (HTTPError)",
       "community post skip: dcinside (HTTPError)",
       "community post skip: dcinside (HTTPError)",
@@ -236,12 +239,179 @@
       "community post skip: clien (no body text)",
       "community post skip: clien (no body text)",
       "community post skip: clien (no body text)",
-      "community post skip: clien (no body text)",
-      "community post text: 0 of 18 posts read",
-      "community top 10: 1:5:naver_cafe, 2:4:fmkorea, 3:4:naver_cafe, 4:4:naver_cafe, 5:4:naver_cafe, 6:4:dcinside, 7:4:dcinside, 8:4:dcinside, 9:2:naver_cafe, 10:2:naver_cafe"
+      "community post text: 0 of 16 posts read",
+      "community top 10: 1:5:naver_cafe, 2:5:naver_cafe, 3:5:naver_cafe, 4:4:naver_cafe, 5:4:dcinside, 6:4:dcinside, 7:4:dcinside, 8:3:fmkorea, 9:4:naver_cafe, 10:4:naver_cafe"
     ]
   },
   "articles": [
+    {
+      "id": "art-5fd00ecc732068",
+      "headline": "“글로벌화 가속” 주문한 곽노정 사장, 해외 생산기지 투자 힘실린다",
+      "body": "미국 인디애나주 웨스트라피엣에 40억 달러 이상을 투입해 AI 메모리 첨단 패키징 생산라인을 구축하며 2029년 하반기 차세대 HBM 양산 예정\n말레이시아에 범용 D램 후공정을 위한 패키징 및 테스트 기지를 추가하여 가격 경쟁력 확보 추진\n일본 미야기현의 소재·부품·장비 생태계와 도호쿠대학 인프라를 활용한 반도체 후공정 투자 검토\n10나노급(1c) D램을 적용해 핀당 16Gbps 이상의 속도와 20% 이상의 전력 효율을 개선한 7세대 HBM4E 8단 32GB 제품 양산 돌입\n양산 중인 HBM4E 8단 제품은 엔비디아의 차세대 AI 가속기 '루빈 울트라'를 겨냥해 공급될 예정",
+      "sector": "실적/투자/정책/인사",
+      "sector_score": 4,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T09:38:00+09:00",
+      "placement": "top",
+      "source_name": "Naver News Search",
+      "source_url": "https://biz.heraldcorp.com/article/10986167?ref=naver",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "투자*2"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "실적/투자/정책/인사",
+      "importance_score": 5,
+      "llm_keywords": [
+        "SK하이닉스",
+        "HBM4E",
+        "첨단 패키징",
+        "루빈 울트라",
+        "1c D램"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-5fd00ecc732068.jpg"
+    },
+    {
+      "id": "art-87211cbe2c1a69",
+      "headline": "맞춤형 AI 반도체 , 올해 GPU 출하량 첫 추월 전망…엔비디아 독주 흔들리...",
+      "body": "2027년 글로벌 고성능 클라우드용 AI 반도체 출하량이 전년 대비 65.4% 증가한 2,609만 개에 달할 전망이다.\n맞춤형 반도체(ASIC) 출하량이 1,400만 개 이상으로 전체의 약 60%를 차지하며 사상 처음으로 GPU 출하량(1,000만 개 이상)을 추월할 것으로 예상된다.\n엔비디아의 고성능 클라우드용 GPU 출하량 전망치는 기존 909만 6,000개에서 859만 6,000개로 50만 개 하향 조정되었다.\n구글의 TPU 출하량은 전년 대비 134% 증가한 800만 9,000개로 전망되며, TSMC 등을 통한 생산량이 엔비디아 수준에 육박할 것으로 보인다.\n2026년 2분기 신규 공급 AI 반도체의 연산 능력 점유율은 엔비디아가 63%로 1위를 기록했으며 구글(25%)과 아마존(5%)이 뒤를 이었다.",
+      "sector": "설계",
+      "sector_score": 11,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T09:15:00+09:00",
+      "placement": "main",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.edaily.co.kr/News/Read?newsId=01207046648593784&mediaCodeNo=257",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "ASIC*2(body)",
+        "GPU*2",
+        "AI 반도체*2",
+        "설계*1(body)"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "설계",
+      "importance_score": 5,
+      "llm_keywords": [
+        "ASIC",
+        "GPU",
+        "엔비디아",
+        "구글 TPU",
+        "AI 가속기"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-87211cbe2c1a69.jpg"
+    },
+    {
+      "id": "art-d682e9f4aab499",
+      "headline": "‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거...",
+      "body": "젠슨 황 엔비디아 CEO가 CES 2027 쇼케이스에서 오픈소스 AI 모델과 로봇·자율주행 등 피지컬 AI 전략을 발표한다.\n엔비디아는 루빈 GPU 72개와 베라 CPU 36개를 통합한 '베라 루빈 NVL72' 랙을, AMD는 MI455X GPU 72개와 에픽 CPU를 결합한 '헬리오스' 랙 시스템을 통해 경쟁한다.\n퀄컴 크리스티아노 아몬 CEO가 AI 및 양자 기술 특화 행사인 'CES 파운드리'의 기조연설자로 참여해 컴퓨팅 및 기기 변화를 발표한다.\n삼성전자는 차세대 낸드 스토리지 'UFS 5.0'과 저전력 모바일 D램 모듈 'LPDDR5X SOCAMM2'로 CES 혁신상을 수상했다.\n딥엑스(피지컬 AI), 모빌린트(NPU), 엑시나(CXL 메모리 연산), 하이퍼엑셀(LLM 추론 LPU) 등 국내 팹리스 기업들이 AI 반도체 솔루션을 전시한다.",
+      "sector": "설계",
+      "sector_score": 4,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T09:01:00+09:00",
+      "placement": "main",
+      "source_name": "Naver News Search",
+      "source_url": "https://biz.heraldcorp.com/article/10985808?ref=naver",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "AI 반도체*2"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "설계",
+      "importance_score": 5,
+      "llm_keywords": [
+        "CES 2027",
+        "베라 루빈 NVL72",
+        "헬리오스 랙",
+        "UFS 5.0",
+        "LPDDR5X SOCAMM2"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-d682e9f4aab499.jpg"
+    },
+    {
+      "id": "art-2a4e081fb55c11",
+      "headline": "마이크로소프트, 자체 AI 반도체 마이아300 올해 대규모 배치…엔비디아...",
+      "body": "마이크로소프트가 올해 100만 개 이상의 3세대 자체 AI 가속기 '마이아300'을 대규모로 배치할 계획이다.\n마이아300은 TSMC 2나노(N2P) 공정을 연산용 칩렛에 적용했으며 연산, 메모리 제어, 입출력 기능을 분리 설계했다.\nHBM4 8개 스택을 탑재해 최대 18TB/s의 메모리 대역폭을 구현했으며, 가속기 개당 열설계전력(TDP)은 950W다.\n서버 랙당 가속기 96개와 27.6TB의 HBM을 탑재하며, 전체 전력 167kW 규모에 액체냉각 시스템을 적용했다.\n마이아200 대비 랙 단위 토큰 처리량은 최대 7배, 전력당 연산 성능은 2.5배 이상 개선되었다고 밝혔다.",
+      "sector": "설계",
+      "sector_score": 6,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T08:56:00+09:00",
+      "placement": "main",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.jemin.com/news/articleView.html?idxno=856857",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "가속기*2(body)",
+        "AI 반도체*2"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "설계",
+      "importance_score": 5,
+      "llm_keywords": [
+        "마이아300",
+        "TSMC N2P",
+        "HBM4",
+        "AI 가속기",
+        "액체냉각"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-2a4e081fb55c11.jpg"
+    },
+    {
+      "id": "art-9ca5d9a1c8602f",
+      "headline": "[K 반도체 딜레마] 美 D램 생산은 마이크론뿐…삼성 우위 흔들리나",
+      "body": "마이크론이 HBM4E 등 차세대 고대역폭 메모리 제품 개발에 속도를 내고 있음\n현재 미국 내 D램 생산은 마이크론이 유일하게 수행 중인 상황임\n삼성전자와 SK하이닉스는 고사양 메모리 시장에서 기술력과 생산능력을 기반으로 경쟁하고 있음\n빅테크 기업들이 메모리 반도체 공급 부족(쇼티지) 상황에 놓여 있음\n마이크론의 차세대 제품 개발 가속화로 한국 기업들의 시장 우위 변동 가능성이 제기됨",
+      "sector": "소자",
+      "sector_score": 6,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T08:02:00+09:00",
+      "placement": "main",
+      "source_name": "Naver News Search",
+      "source_url": "https://news.dealsitetv.com/articles/180757",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "D램*3"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "소자",
+      "importance_score": 5,
+      "llm_keywords": [
+        "HBM4E",
+        "마이크론",
+        "삼성전자",
+        "SK하이닉스",
+        "D램"
+      ],
+      "publication_mode": "summary"
+    },
     {
       "id": "art-4d6e99d2a35947",
       "headline": "SK하이닉스, 12단 대신 8단 32GB HBM 4E 먼저 양산…고객 요구가 순서 바꿨...",
@@ -252,7 +422,7 @@
       "category": "news",
       "trust": "medium",
       "created_at": "2027-01-02T06:08:00+09:00",
-      "placement": "top",
+      "placement": "main",
       "source_name": "Naver News Search",
       "source_url": "https://www.wikitree.co.kr/articles/1188378",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
@@ -264,7 +434,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "소자",
-      "importance_score": 5,
       "llm_keywords": [
         "HBM4E",
         "SK하이닉스",
@@ -272,6 +441,7 @@
         "어드밴스드 MR-MUF",
         "AI 인프라 투자"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-4d6e99d2a35947.jpg"
     },
@@ -297,7 +467,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "신제품/발표",
-      "importance_score": 5,
       "llm_keywords": [
         "HBM4E",
         "SOCAMM2",
@@ -305,6 +474,7 @@
         "맞춤형 HBM",
         "AI 서버 메모리"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-7d0ce018385268.jpg"
     },
@@ -318,7 +488,7 @@
       "category": "news",
       "trust": "medium",
       "created_at": "2027-01-02T06:00:00+09:00",
-      "placement": "main",
+      "placement": "side",
       "source_name": "Naver News Search",
       "source_url": "https://www.ziksir.com/news/articleView.html?idxno=158806",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
@@ -332,7 +502,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 5,
       "llm_keywords": [
         "HBM4E",
         "하이퍼스케일러",
@@ -340,6 +509,7 @@
         "SK하이닉스",
         "삼성전자"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-8d2bf8dca03ed4.jpg"
     },
@@ -353,7 +523,7 @@
       "category": "news",
       "trust": "medium",
       "created_at": "2027-01-01T20:34:00+09:00",
-      "placement": "main",
+      "placement": "side",
       "source_name": "Naver News Search",
       "source_url": "https://www.edaily.co.kr/News/Read?newsId=02273046648593456&mediaCodeNo=257",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
@@ -366,7 +536,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "공정",
-      "importance_score": 5,
       "llm_keywords": [
         "용인반도체클러스터",
         "SK하이닉스",
@@ -374,6 +543,7 @@
         "HBM",
         "인프라"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-32dda26e7dc8a6.jpg"
     },
@@ -387,7 +557,7 @@
       "category": "news",
       "trust": "medium",
       "created_at": "2027-01-01T20:22:23+09:00",
-      "placement": "main",
+      "placement": "side",
       "source_name": "Google News RSS",
       "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11WFJjb3pBZGdJTUIway12cVlyeEdmRTlXcXRfSUhkRC1TS011dHI2Q1pjSlJXa3QyU2NCb3ZTZmg2UU9udkM0MFpGc0F1QTN3aGhPQlo5VDhLU2lYNkJsR0RaekRFY2c?oc=5",
       "source_note": "Google News search RSS result; original publisher link is retained where available.",
@@ -399,7 +569,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "신제품/발표",
-      "importance_score": 5,
       "llm_keywords": [
         "Grok 5",
         "GPU 22만장",
@@ -407,6 +576,7 @@
         "일론 머스크",
         "초고속 학습"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-37d6b63b1afb4e.jpg"
     },
@@ -420,7 +590,7 @@
       "category": "news",
       "trust": "medium",
       "created_at": "2027-01-01T13:30:03+09:00",
-      "placement": "main",
+      "placement": "side",
       "source_name": "Google News RSS",
       "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQXpMallEdllJSXFjQ1FESW5KNmg2RHNZUl9CYzZrd1Rka3ZZVEVmVWo0MmJFY0lRelRMbEd1WlF2UC1jd2h4X0lFRlFVMksxVWhrOC1B?oc=5",
       "source_note": "Google News search RSS result; original publisher link is retained where available.",
@@ -432,7 +602,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "소자",
-      "importance_score": 5,
       "llm_keywords": [
         "SK하이닉스",
         "HBM",
@@ -440,6 +609,7 @@
         "용수공급",
         "인프라"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-ade485c090b4e9.jpg"
     },
@@ -453,7 +623,7 @@
       "category": "news",
       "trust": "medium",
       "created_at": "2027-01-01T12:18:00+09:00",
-      "placement": "main",
+      "placement": "side",
       "source_name": "Naver News Search",
       "source_url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603313",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
@@ -465,7 +635,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "패키징",
-      "importance_score": 5,
       "llm_keywords": [
         "SK하이닉스",
         "HBM4E",
@@ -473,8 +642,43 @@
         "AI 플라이휠",
         "인디애나 공장"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-8800002cc50818.jpg"
+    },
+    {
+      "id": "art-e285d0b109e64d",
+      "headline": "SK하이닉스, 21조원 노광장비 확보…AI 메모리 수요 자신감",
+      "body": "SK하이닉스가 ASML로부터 약 9조 3,135억 원(65억 3,000만 유로) 규모의 심자외선(DUV) 노광장비를 구매하기로 결정했다.\n지난해 3월 체결한 11조 9,500억 원 규모의 극자외선(EUV) 계약을 포함해 총 21조 2,600억 원 규모의 장비를 2028년 말까지 순차 도입한다.\n2027년부터 2028년까지 전체 생산능력의 50% 이상에 해당하는 물량에 대해 장기 공급계약을 확보했다.\n32Gb D램 기반의 8단 HBM4E 개발을 완료하고 조기 양산에 돌입했다.\n용인 반도체 클러스터와 청주 생산기지를 중심으로 HBM 및 첨단 D램 생산능력 확대를 위한 시설 확충을 추진한다.",
+      "sector": "공정",
+      "sector_score": 9,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-01T12:16:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99579",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "EUV*3(body)",
+        "노광*3"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "공정",
+      "importance_score": 5,
+      "llm_keywords": [
+        "SK하이닉스",
+        "ASML",
+        "HBM4E",
+        "DUV",
+        "EUV"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-e285d0b109e64d.jpg"
     },
     {
       "id": "art-d255576f22e8bc",
@@ -500,7 +704,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "공정",
-      "importance_score": 5,
       "llm_keywords": [
         "HBM4",
         "HBM4E",
@@ -509,75 +712,9 @@
         "SK하이닉스",
         "AI 서버"
       ],
+      "importance_score": 5,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-d255576f22e8bc.jpg"
-    },
-    {
-      "id": "art-ddfa6011d60e36",
-      "headline": "[CES 미리보기] ③ 에이전틱·피지컬 AI 확산…반도체부터 TV까지 격전",
-      "body": "삼성전자는 AI 서버용 LPDDR5X SOCAMM2, DDR5 RDIMM 및 온디바이스 AI용 UFS 5.0을, SK하이닉스는 차세대 HBM 제품군을 공개한다.\n하이퍼엑셀은 삼성전자 4nm 공정을 적용하고 HBM 대신 LPDDR5X를 활용한 LPU 구조의 AI 추론 가속기 'Bertha 500'을 선보인다.\n딥엑스는 삼성전자 2nm 공정 기반 AI 반도체 'DX-M2'를 공개하며, 5W 소비전력으로 80TOPS 연산을 목표로 4분기 초도 양산할 계획이다.\n파네시아는 CXL 기술 기반의 'PCIe 6.4-CXL 3.2 퓨전 스위치'를 통해 서버 랙 간 메모리 자원 공유 및 확장 솔루션을 제시한다.\n엔비디아는 로봇·자율주행용 피지컬 AI 플랫폼을, 퀄컴은 저전력 컴퓨팅 역량을 PC·자동차·로봇·데이터센터로 확대하는 전략을 발표한다.",
-      "sector": "공정",
-      "sector_score": 4,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T10:01:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://www.ddaily.co.kr/page/view/2026123014314791262",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "파운드리*3(body)",
-        "공정*1(body)"
-      ],
-      "summary_method": "llm",
-      "summary_model": "gemma-4-31b-it",
-      "summary_version": 5,
-      "summary_sector": "공정",
-      "importance_score": 5,
-      "llm_keywords": [
-        "CES 2027",
-        "에이전틱 AI",
-        "피지컬 AI",
-        "HBM",
-        "CXL",
-        "2nm"
-      ],
-      "publication_mode": "summary"
-    },
-    {
-      "id": "art-8b1b006ffbf519",
-      "headline": "380조도 놀라운데…매 분기 ‘새 역사’ 삼성전자, 올해 ‘영업익 500조...",
-      "body": "삼성전자의 지난해 4분기 매출은 217조원, 영업이익은 126조원으로 추정되며 연간 영업이익 전망치는 약 380조원 수준이다.\n카운터포인트리서치는 내년 삼성전자의 HBM 출하량 점유율을 40%로 예측하며 SK하이닉스(37%)를 상회할 것으로 전망했다.\n6세대 HBM4 경쟁력을 바탕으로 올해 상반기 중 7세대 HBM4E 양산을 본격화할 계획이다.\n엔비디아뿐만 아니라 구글, AMD 등 AI 가속기 고객사로 HBM 공급처를 다변화하고 있다.\n글로벌 5대 데이터센터 고객사와 체결한 장기공급계약(LTA)을 통해 올해 2분기부터 D램 출하비트의 60~70%를 전환할 예정이다.",
-      "sector": "설계",
-      "sector_score": 2,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T08:01:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://biz.heraldcorp.com/article/10985815?ref=naver",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "가속기*2(body)"
-      ],
-      "summary_method": "llm",
-      "summary_model": "gemma-4-31b-it",
-      "summary_version": 5,
-      "summary_sector": "설계",
-      "llm_keywords": [
-        "삼성전자",
-        "HBM4E",
-        "HBM 점유율",
-        "AI 가속기",
-        "LTA"
-      ],
-      "importance_score": 5,
-      "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-8b1b006ffbf519.jpg"
     },
     {
       "id": "art-f2fe25fce58179",
@@ -601,7 +738,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "공정",
-      "importance_score": 4,
       "llm_keywords": [
         "삼성전자",
         "SK하이닉스",
@@ -609,6 +745,7 @@
         "메모리 업황",
         "주주환원"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-f2fe25fce58179.jpg"
     },
@@ -634,7 +771,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "신제품/발표",
-      "importance_score": 4,
       "llm_keywords": [
         "RE100",
         "재생에너지",
@@ -642,6 +778,7 @@
         "녹색프리미엄",
         "탄소중립"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-500609b8e82358.jpg"
     },
@@ -667,7 +804,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 4,
       "llm_keywords": [
         "삼성전자",
         "SK하이닉스",
@@ -675,6 +811,7 @@
         "평택 P5",
         "용인 반도체 클러스터"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-4c26cfa0d11616.jpg"
     },
@@ -700,7 +837,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "신제품/발표",
-      "importance_score": 4,
       "llm_keywords": [
         "반도체 수출",
         "DDR5",
@@ -708,6 +844,7 @@
         "대미 무역흑자",
         "관세 압박"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-f4e1013af26188.jpg"
     },
@@ -716,7 +853,7 @@
       "headline": "메모리만 만들면 1위 못지켜 … '차세대 후공정'에 사활 걸어야 [초기술...",
       "body": "한미반도체는 HBM 생산용 열압착 방식 TC본더와 AI 반도체용 패키징 장비를 주력으로 공급하고 있다.\n네패스는 시스템반도체 패키징 및 팬아웃(Fan-Out) 공정을 통해 여러 칩을 집적하는 역량을 보유하고 있다.\n실리콘 미세화 공정이 2나노 한계에 다다르며 칩 적층 및 여러 칩을 묶는 첨단 후공정 패키징 기술이 핵심 경쟁력으로 부각되었다.\n국내 반도체 기업들은 메모리 중심 구조에서 벗어나 어드밴스트 패키징 투자 및 M&A를 통한 생태계 확장을 추진하고 있다.\n팹리스, 파운드리, 패키징, 검사 장비를 아우르는 유기적 생태계 구축을 위해 세액공제 확대 등 정책적 지원이 요구되는 상황이다.",
       "sector": "패키징",
-      "sector_score": 7,
+      "sector_score": 4,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
@@ -727,14 +864,12 @@
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
-        "패키징*3(body)",
         "후공정*2"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "패키징",
-      "importance_score": 4,
       "llm_keywords": [
         "HBM",
         "TC본더",
@@ -742,6 +877,7 @@
         "어드밴스트 패키징",
         "2나노"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-e9e8da1a42e67e.jpg"
     },
@@ -767,13 +903,13 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "소자",
-      "importance_score": 4,
       "llm_keywords": [
         "SK하이닉스",
         "용인 반도체클러스터",
         "HBM",
         "공업용수"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-083b781deb9b1a.jpg"
     },
@@ -800,48 +936,49 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "공정",
-      "importance_score": 4,
       "llm_keywords": [
         "삼성전자",
         "테일러 팹",
         "2나노",
         "수율"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-311ae94eb07b53.jpg"
     },
     {
-      "id": "art-30119d656df86d",
-      "headline": "남한강 물, 원삼 팹으로 흐른다… 용인반도체클러스터 ‘첫 물길’ 열려",
-      "body": "용인반도체클러스터 1·2기 팹(FAB) 대상 공업용수 공급시설이 1일부터 본격 가동되었다.\n여주 남한강 취수장 1곳, 가압장 2곳, 도수관로 36.8km를 통해 하루 최대 26만 5,000톤의 원수를 공급한다.\n1단계 사업비 4,961억 원이 투입되었으며, 산단 용수 사용량은 올해 8만 3,244톤에서 2031년 20만 7,000톤까지 증가할 전망이다.\nSK하이닉스는 다음 달 첫 팹의 절반가량에 생산 장비를 반입하고, 10월부터 용인 생산 HBM을 출시할 계획이다.\n2034년 완공 목표의 2단계 사업(1조 2,502억 원)을 통해 팔당취수장에서 팹 3·4기용 용수 30만 8,000톤을 추가 공급할 예정이다.",
-      "sector": "공정",
-      "sector_score": 4,
+      "id": "art-e2e6b46d544642",
+      "headline": "[2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다",
+      "body": "2027년 반도체 전망으로 HBM 생산능력 집중으로 인한 일반 D램 수급 부족 가능성이 제기됨\nAI 칩의 확산이 HBM뿐만 아니라 일반 D램의 수요 증가로 이어지는 구조가 분석됨\nHBM 생산 비중 확대가 전체 D램 공급량에 영향을 주는 병목 현상이 핵심 내용으로 다뤄짐\n제공된 텍스트 내에 구체적인 기업명, 공정 노드, 수치 등의 세부 데이터는 포함되지 않음\nAI 인프라 확장에 따른 메모리 반도체 시장의 공급망 변화 가능성이 언급됨",
+      "sector": "소자",
+      "sector_score": 12,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T11:56:00+09:00",
+      "created_at": "2027-01-01T10:37:52+09:00",
       "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://www.sedaily.com/article/20133399?ref=naver",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
+      "source_name": "Google News RSS",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Hb1ctM1RSOXpiaU5rZFFuQ0Q1N2dYT1F4Nl9OVGw3N1NFMWJ2eTllOURSMGdLSDdmSHZaRE5xNVRKZlByYXZ0Tk5meWxZUDI0NU10YkNBOVc?oc=5",
+      "source_note": "Google News search RSS result; original publisher link is retained where available.",
+      "raw_source_type": "rss",
       "matched_keywords": [
-        "팹*2"
+        "D램*3",
+        "HBM*3"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
-      "summary_sector": "공정",
+      "summary_sector": "소자",
       "importance_score": 4,
       "llm_keywords": [
-        "용인반도체클러스터",
-        "SK하이닉스",
         "HBM",
-        "공업용수",
-        "인프라"
+        "D램",
+        "AI 칩",
+        "공급망",
+        "2027 전망"
       ],
       "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-30119d656df86d.jpg"
+      "image_url": "assets/thumbs/2027-01-02/art-e2e6b46d544642.jpg"
     },
     {
       "id": "art-bc54ed7b655143",
@@ -867,7 +1004,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 4,
       "llm_keywords": [
         "두산그룹",
         "SK실트론",
@@ -875,6 +1011,7 @@
         "AI 데이터센터",
         "설비투자"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-bc54ed7b655143.jpg"
     },
@@ -900,7 +1037,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "신제품/발표",
-      "importance_score": 4,
       "llm_keywords": [
         "휴머노이드 로봇",
         "젯슨 토르",
@@ -908,77 +1044,75 @@
         "호남권 반도체 국가산단",
         "DS부문"
       ],
+      "importance_score": 4,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-03bf94cd9e3092.jpg"
     },
     {
-      "id": "art-06f4aac086b4c7",
-      "headline": "SK하이닉스 '21조 베팅'... 노광장비 9.3조 추가투입",
-      "body": "SK하이닉스가 올해 ASML 노광장비 도입을 위해 총 약 21조 원 규모의 투자를 진행함\n지난 3월 ASML 코리아와 약 11조 9,500억 원 규모의 EUV 노광장비 도입 계약을 체결함\n연말까지 9.3조 원 규모의 노광장비 물량을 추가로 확보하기로 결정함\n연초와 연말 두 차례에 걸쳐 대규모 EUV 장비 물량을 선제적으로 확보함\nASML과의 계약을 통해 차세대 공정용 노광장비 공급망을 강화함",
-      "sector": "공정",
-      "sector_score": 9,
+      "id": "art-348ffe978336c1",
+      "headline": "300단 넘는 낸드 시대 열린다…엘티씨 소재 사업에 쏠린 시선",
+      "body": "자회사 엘에스이가 국내 주요 메모리 고객사의 Y1 신규 팹 투자와 연계해 반도체 세정장비 공급 확대를 추진함\n자회사 엘티씨에이엠이 300단 이상 고단 낸드플래시 생산 비중 확대에 따른 전용 반도체 소재 공급 수혜를 전망함\n엘티씨 본사가 HBM4용 신규 소재를 공급하여 실적 턴어라운드를 도모함\n낸드 고단화 공정의 증착, 식각, 세정 단계에서 정밀도 향상을 위한 고도화된 소재 수요가 증가하는 추세임\n현대차증권은 엘티씨의 실적 변수로 Y1 팹 장비 발주 시점, 고단 낸드 양산 일정, HBM4 소재 채택 여부를 제시함",
+      "sector": "소자",
+      "sector_score": 6,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T09:12:00+09:00",
+      "created_at": "2027-01-02T09:08:00+09:00",
       "placement": "side",
       "source_name": "Naver News Search",
-      "source_url": "https://magazine.hankyung.com/business/article/202612313783b",
+      "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519907",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
-        "EUV*3(body)",
-        "노광*3"
+        "낸드*3"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
-      "summary_sector": "공정",
-      "importance_score": 4,
+      "summary_sector": "소자",
+      "importance_score": 3,
       "llm_keywords": [
-        "SK하이닉스",
-        "ASML",
-        "EUV",
-        "노광장비",
-        "설비투자"
+        "엘티씨",
+        "HBM4",
+        "300단 낸드",
+        "세정장비",
+        "Y1 팹"
       ],
       "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-06f4aac086b4c7.jpg"
+      "image_url": "assets/thumbs/2027-01-02/art-348ffe978336c1.jpg"
     },
     {
-      "id": "art-9d1afd70460be3",
-      "headline": "[동북아 정세 브리핑] 中 시진핑 당대회·군 창설 100주년 강조·美 대만...",
-      "body": "삼성전자 시안 공장과 SK하이닉스 우시·다롄 공장의 미국산 반도체 제조장비 반입 연간 허가가 지난해 12월 31일 만료됨\n올해분 장비 반입 허가 갱신 여부는 현재까지 확인되지 않은 상태임\n허가 공백이 장기화될 경우 기존 설비의 유지·보수 및 공정 고도화 작업에 영향이 있을 수 있음\n미국의 대중국 반도체 수출통제 강화로 인해 한국 기업의 중국 내 생산거점 및 공급망 전략 부담이 가중됨\n미국이 대중국 견제 정책의 법제화를 서두름에 따라 한국 반도체 산업에 장기적인 영향이 미칠 전망임",
-      "sector": "실적/투자/정책/인사",
-      "sector_score": 9,
+      "id": "art-9297424f921f69",
+      "headline": "반도체 ·조선 '질주', 철강·석유화학 '버티기'…2027년 산업 기상도",
+      "body": "산업연구원(KIET)은 2027년 반도체 수출액이 전년 대비 29.9% 증가한 6,690억 달러를 기록할 것으로 전망함.\n2027년 반도체 생산량은 AI 투자 확대와 고부가 제품 중심의 생산능력 확충에 힘입어 전년 대비 19.9% 증가할 것으로 예상됨.\nAI 데이터센터 구축 경쟁으로 고대역폭메모리(HBM), AI 가속기, 서버용 메모리, 기업용 SSD의 수요가 증가할 전망임.\n삼정KPMG는 반도체 공급 제약 상황이 당분간 유지될 것으로 분석함.\n메모리 반도체 공급 제약과 부품 가격 상승으로 인해 스마트폰 전체 출하량의 뚜렷한 반등은 어려울 것으로 보임.",
+      "sector": "설계",
+      "sector_score": 2,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T08:44:00+09:00",
+      "created_at": "2027-01-02T08:00:00+09:00",
       "placement": "side",
       "source_name": "Naver News Search",
-      "source_url": "http://kor.theasian.asia/archives/428490",
+      "source_url": "https://www.econovill.com/news/articleView.html?idxno=762499",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
-        "보조금*3(body)",
-        "수출통제*3(body)",
-        "규제*3(body)"
+        "가속기*2(body)"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
-      "summary_sector": "실적/투자/정책/인사",
+      "summary_sector": "설계",
+      "importance_score": 3,
       "llm_keywords": [
-        "반도체 장비 반입 허가",
-        "삼성전자",
-        "SK하이닉스",
-        "미국 수출통제",
-        "공급망 전략"
+        "반도체 수출 전망",
+        "HBM",
+        "AI 데이터센터",
+        "산업연구원",
+        "삼정KPMG"
       ],
-      "importance_score": 4,
       "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-9d1afd70460be3.jpg"
+      "image_url": "assets/thumbs/2027-01-02/art-9297424f921f69.jpg"
     },
     {
       "id": "art-a9793126b48ff7",
@@ -1003,7 +1137,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 3,
       "llm_keywords": [
         "설비투자",
         "수주잔고",
@@ -1011,6 +1144,7 @@
         "평택 P5",
         "용인 CCSS"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-a9793126b48ff7.jpg"
     },
@@ -1037,7 +1171,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "패키징",
-      "importance_score": 3,
       "llm_keywords": [
         "SDT",
         "아이온큐",
@@ -1045,6 +1178,7 @@
         "시스템 파운드리",
         "QPU"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-2f7d6a466c7fbf.jpg"
     },
@@ -1070,7 +1204,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "패키징",
-      "importance_score": 3,
       "llm_keywords": [
         "반도체 수출",
         "HBM",
@@ -1078,6 +1211,7 @@
         "산업연구원",
         "메모리 가격"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-65ce4e11e95e69.jpg"
     },
@@ -1104,7 +1238,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 3,
       "llm_keywords": [
         "AI CAPEX",
         "커스텀 HBM",
@@ -1112,6 +1245,7 @@
         "고객 다변화",
         "빅테크"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-5661d4503306c3.jpg"
     },
@@ -1137,7 +1271,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "설계",
-      "importance_score": 3,
       "llm_keywords": [
         "반도체 수출",
         "HBM",
@@ -1145,6 +1278,7 @@
         "메모리 반도체",
         "무역수지"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-010a404522ce10.jpg"
     },
@@ -1173,49 +1307,15 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "설계",
-      "importance_score": 3,
       "llm_keywords": [
         "SiCA",
         "반도체 설계 인력",
         "EDA 툴",
         "일본 반도체 재건"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-97b0569e7cd7d3.jpg"
-    },
-    {
-      "id": "art-1b2cb5edd9f577",
-      "headline": "이상일 용인시장 \" 반도체 중심도시 도약\"",
-      "body": "SK하이닉스 용인반도체클러스터 내 첫 번째 생산시설의 클린룸 장비 반입이 2월부터 시작될 예정임\n용인 생산 시설에서 제조된 HBM의 세계 시장 수출이 10월 중으로 예상됨\n삼성전자 첨단시스템반도체클러스터 국가산업단지의 부지 조성 작업이 착수됨\n세계 2위 반도체 장비 기업 어플라이드머티어리얼즈(AMAT) 한국 법인이 용인반도체클러스터 협력화단지 입주 협약을 체결함\n반도체고등학교의 안정적 운영과 AI예술융합고 설립 추진을 통해 반도체 전문 인재 양성 기반을 강화함",
-      "sector": "공정",
-      "sector_score": 3,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T17:50:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://www.job-post.co.kr/news/articleView.html?idxno=249005",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "팹*2(body)",
-        "클린룸*1(body)"
-      ],
-      "summary_method": "llm",
-      "summary_model": "gemma-4-31b-it",
-      "summary_version": 5,
-      "summary_sector": "공정",
-      "importance_score": 3,
-      "llm_keywords": [
-        "용인반도체클러스터",
-        "SK하이닉스",
-        "삼성전자",
-        "HBM",
-        "어플라이드머티어리얼즈"
-      ],
-      "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-1b2cb5edd9f577.jpg"
     },
     {
       "id": "art-b0148132151f8f",
@@ -1239,7 +1339,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "설계",
-      "importance_score": 3,
       "llm_keywords": [
         "SK하이닉스",
         "HBM",
@@ -1247,6 +1346,7 @@
         "AI 반도체",
         "그룹 전략"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-b0148132151f8f.jpg"
     },
@@ -1272,7 +1372,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "소자",
-      "importance_score": 3,
       "llm_keywords": [
         "모바일 D램",
         "서버용 DDR5",
@@ -1280,6 +1379,7 @@
         "LPDDR5X",
         "마이크론"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-2c71cf3c00f198.jpg"
     },
@@ -1305,47 +1405,14 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "설계",
-      "importance_score": 3,
       "llm_keywords": [
         "GPU",
         "과제 공모",
         "AI 인프라"
       ],
+      "importance_score": 3,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-85eac006953ea5.jpg"
-    },
-    {
-      "id": "art-087e14720e7273",
-      "headline": "[리더십] '기술통' 황상준, 전영현 바통 이어받다…삼성전자 메모리 패러다임 전환",
-      "body": "황상준 부사장이 전영현 부회장의 뒤를 이어 삼성전자 메모리 사업부 리더십을 맡음\n삼성전자 메모리 사업의 패러다임 전환을 추진하기 위한 인사이동으로 명시됨\n확인된 내용은 황상준 부사장의 보직 변경 및 리더십 승계 사실임\n구체적인 기술 로드맵이나 세부 사업 전략 변경 사항은 기사 내에 포함되지 않음\n해당 인사는 삼성전자 메모리 부문의 리더십 교체를 통한 조직 변화를 목적으로 함",
-      "sector": "소자",
-      "sector_score": 2,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-02T06:00:00+09:00",
-      "placement": "side",
-      "source_name": "Google News RSS",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wSlpZNDdhRVBObGNpQ3NtQ1lzYkprNDgxTWswQnEzQkxhdVQ3cFJLZGNFMFNkb19CRER1S0pIdzNXMjU5bTU3bE9SR0MwX0FrbTlLLXFEQlR5Z0hEdlQwbzV3TV9XQ08yRmRBTHZDQ1BJeHpO?oc=5",
-      "source_note": "Google News search RSS result; original publisher link is retained where available.",
-      "raw_source_type": "rss",
-      "matched_keywords": [
-        "메모리*1"
-      ],
-      "summary_method": "llm",
-      "summary_model": "gemma-4-31b-it",
-      "summary_version": 5,
-      "summary_sector": "소자",
-      "importance_score": 2,
-      "llm_keywords": [
-        "삼성전자",
-        "황상준",
-        "전영현",
-        "메모리 사업부",
-        "리더십 교체"
-      ],
-      "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-087e14720e7273.jpg"
     },
     {
       "id": "art-9d7ed36e93f994",
@@ -1369,13 +1436,13 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "설계",
-      "importance_score": 2,
       "llm_keywords": [
         "제타바이트",
         "GPU 클라우드",
         "AI 인프라",
         "셀프서비스"
       ],
+      "importance_score": 2,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-9d7ed36e93f994.jpg"
     },
@@ -1401,7 +1468,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "공정",
-      "importance_score": 2,
       "llm_keywords": [
         "옵티머스",
         "아틀라스",
@@ -1409,6 +1475,7 @@
         "휴머노이드",
         "CES 2027"
       ],
+      "importance_score": 2,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-4752599c7613d1.jpg"
     },
@@ -1436,7 +1503,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 2,
       "llm_keywords": [
         "AI CAPEX",
         "반도체 영업이익",
@@ -1444,6 +1510,7 @@
         "CES 2027",
         "빅테크"
       ],
+      "importance_score": 2,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-3089b78602568c.jpg"
     },
@@ -1469,7 +1536,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "공정",
-      "importance_score": 2,
       "llm_keywords": [
         "휴머노이드",
         "CES 2027",
@@ -1477,6 +1543,7 @@
         "로봇 공급망",
         "정밀 제어"
       ],
+      "importance_score": 2,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-e28e24b5ff16cb.jpg"
     },
@@ -1502,7 +1569,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "소자",
-      "importance_score": 2,
       "llm_keywords": [
         "리벨리온",
         "AI 추론 칩",
@@ -1510,167 +1576,172 @@
         "시스템 아키텍처",
         "반도체 공급망"
       ],
+      "importance_score": 2,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-503448894ba19b.jpg"
     },
     {
-      "id": "art-c1eabd68f36b8b",
-      "headline": "“HBM 가격 2배 뛴다”..엔비디아, 독주 흔들리나(?)",
-      "body": "HBM 가격이 기존 대비 2배 상승할 것이라는 전망이 제기됨\nHBM 가격 급등이 엔비디아의 시장 독주 체제에 영향을 줄 가능성이 언급됨\n제공된 텍스트 내에 구체적인 가격 상승 시점이나 세부 근거는 포함되지 않음\n특정 HBM 제품 세대나 제조사별 공급 상황에 대한 상세 내용은 확인되지 않음\n엔비디아의 구체적인 대응 전략이나 수치화된 영향 분석 결과는 명시되지 않음",
-      "sector": "소자",
-      "sector_score": 6,
+      "id": "art-150a2e0cb57ebd",
+      "headline": "블록체인 구조 바뀐다… 모듈형 기술이 미래 인프라 될까",
+      "body": "모듈형 블록체인은 네트워크 기능을 실행, 결제, 합의, 데이터 가용성(DA) 영역으로 분리하여 처리 속도와 확장성을 개선하는 기술 구조다.\n니어프로토콜은 샤딩 기술을 적용한 레이어1 블록체인으로, AI 에이전트 및 탈중앙화 애플리케이션을 위한 AI 결합 생태계 확대를 추진하고 있다.\n타이코, 스타크넷, 지케이싱크는 영지식증명(ZKP) 기술을 활용해 이더리움의 거래 처리 효율을 높이는 레이어2 확장 솔루션을 제공한다.\n셀레스티아는 모듈형 블록체인 구조에서 거래 검증에 필요한 데이터를 제공하는 독립적인 데이터 가용성(DA) 기능을 수행한다.\n블록체인 네트워크 확장 및 AI 서비스 수요 증가 시 SK하이닉스의 HBM 등 AI 데이터센터용 고성능 메모리 인프라 수요가 간접적으로 연동될 수 있다.",
+      "sector": "공정",
+      "sector_score": 3,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T10:45:30+09:00",
+      "created_at": "2027-01-02T09:04:00+09:00",
       "placement": "side",
-      "source_name": "Google News RSS",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fTTNTbk1ibEZWdEg5WDI3Um9UTlh3QVY4bmthMU1LakJDdzhiSk5hTTZocHJZZmJwMFRsS1ZBcld4RDV0ZlBfcVJZM2lyaWR4eEV1Q1hNdjRkZThtN3RQcEtfTFYwdmhiUUE1anFyREpkcUFxWlE?oc=5",
-      "source_note": "Google News search RSS result; original publisher link is retained where available.",
-      "raw_source_type": "rss",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519905",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
       "matched_keywords": [
-        "HBM*3"
+        "파운드리*3(body)"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
-      "summary_sector": "소자",
-      "importance_score": 2,
+      "summary_sector": "공정",
+      "importance_score": 1,
       "llm_keywords": [
-        "HBM",
-        "엔비디아"
+        "모듈형 블록체인",
+        "데이터 가용성(DA)",
+        "영지식증명(ZKP)",
+        "레이어2",
+        "HBM"
       ],
       "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-c1eabd68f36b8b.jpg"
+      "image_url": "assets/thumbs/2027-01-02/art-150a2e0cb57ebd.jpg"
     },
     {
-      "id": "art-9cee95f0b4dd85",
-      "headline": "2027년에도 메모리 슈퍼사이클 삼성·하이닉스 HBM 경쟁 주목",
-      "body": "삼성전자와 SK하이닉스가 HBM 시장에서 경쟁을 지속하고 있음\n메모리 슈퍼사이클의 영향이 2027년까지 이어질 것으로 전망됨\n기사 내 구체적인 HBM 제품 세대나 기술 사양은 명시되지 않음\n공정 노드, 수율, 생산 능력 등 기술적 세부 사항은 확인되지 않음\n특정 고객사와의 계약이나 구체적인 출하 일정에 대한 정보는 포함되지 않음",
-      "sector": "소자",
-      "sector_score": 8,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T10:00:00+09:00",
-      "placement": "side",
-      "source_name": "Google News RSS",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MOE9SU0NkSkNDWkVLUjhkVEhrX0ZqYjZ1STdXUTVNeDVSRFNfMFQ2NTlPenB5TU1SUHBwZENSbFJDNEpGRjl3bUhrTENZMG1nWk01bTQxRlRZNUhMR3Y4NkgwT3oyeU1nT3J5Sg?oc=5",
-      "source_note": "Google News search RSS result; original publisher link is retained where available.",
-      "raw_source_type": "rss",
-      "matched_keywords": [
-        "HBM*3",
-        "메모리*1"
-      ],
-      "summary_method": "llm",
-      "summary_model": "gemma-4-31b-it",
-      "summary_version": 5,
-      "summary_sector": "소자",
-      "importance_score": 2,
-      "llm_keywords": [
-        "HBM",
-        "삼성전자",
-        "SK하이닉스",
-        "메모리 슈퍼사이클"
-      ],
-      "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-9cee95f0b4dd85.jpg"
-    },
-    {
-      "id": "art-0b5f78145e3c87",
-      "headline": "K-반도체 투톱, 올해 영업이익 첫 ‘합산 1000조’ 넘본다",
-      "body": "삼성전자와 SK하이닉스의 올해 합산 영업이익이 처음으로 1,000조 원 규모에 달할 것으로 전망됨\n제공된 기사 본문에는 구체적인 산출 근거 및 세부 재무 수치가 포함되지 않음\n확인된 내용은 K-반도체 양사의 영업이익 합산 전망치에 관한 헤드라인 수준의 정보임\n제품군별 기여도나 분기별 예상 실적 등 세부 분석 내용은 원문에 명시되지 않음\n해당 수치의 달성 가능성이나 구체적인 시장 분석 데이터는 확인되지 않음",
+      "id": "art-58c9d65c245e7c",
+      "headline": "[2027 전망]금융지주·은행권, 새해 경영 화두는 '생산적금융·AI·지배구...",
+      "body": "KB·신한·하나·우리·NH농협 등 주요 금융지주가 2027년 경영 전략으로 AI 전환과 기업금융 중심의 생산적 금융 확대를 추진한다.\nKB금융은 AI플랫폼부문총괄을 신설하고, 하나은행은 디지털 전략과 AI 전환 기능을 통합한 AI디지털혁신단을 신설했다.\nNH농협은행은 고객 서비스 및 영업 의사결정 분야에 자율적으로 업무를 수행하는 '에이전틱 AI' 적용을 확대한다.\n신한금융은 신한DS 내 AI보안연구센터를 신설하여 AI 기반 사이버 위협 탐지와 딥페이크·피싱 대응 역량을 강화한다.\n금융지주들은 반도체 및 AI 등 첨단산업에 대한 직접 투자와 기업투자금융(CIB) 기능을 강화하는 방향으로 사업 전략을 재편한다.",
       "sector": "실적/투자/정책/인사",
       "sector_score": 6,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T09:00:00+09:00",
+      "created_at": "2027-01-02T09:00:00+09:00",
       "placement": "side",
-      "source_name": "Google News RSS",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SWWtzaDBXQ3h2dk9uWGQ0ZGdyQVZjY2tPNTdtXy04Y21lMGpIVHZpLTZhUk85RHpXc2JPY28zMnRMWTV3V3l6R1dHUEhObk1LeE00XzQ0TllLdnc?oc=5",
-      "source_note": "Google News search RSS result; original publisher link is retained where available.",
-      "raw_source_type": "rss",
+      "source_name": "Naver News Search",
+      "source_url": "https://daily.hankooki.com/news/articleView.html?idxno=1439779",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
       "matched_keywords": [
-        "영업이익*3"
+        "선임*3(body)",
+        "인사*3(body)"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 2,
+      "importance_score": 1,
       "llm_keywords": [
-        "삼성전자",
-        "SK하이닉스",
-        "영업이익"
+        "금융 AI",
+        "에이전틱 AI",
+        "생산적 금융",
+        "AI 보안",
+        "기업투자금융"
       ],
       "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-0b5f78145e3c87.jpg"
+      "image_url": "assets/thumbs/2027-01-02/art-58c9d65c245e7c.jpg"
     },
     {
-      "id": "art-9679552f6b5451",
-      "headline": "엔비디아·마이크론에 369억달러 몰렸다…월가 돈의 방향은 AI 반도체",
-      "body": "뉴욕증권거래소에서 엔비디아가 약 188억 달러, 마이크론 테크놀로지가 약 181억 달러의 거래대금을 기록하며 AI 반도체 기업에 자금이 집중됨.\n맞춤형 AI 칩의 브로드컴, AI 가속기의 AMD, 첨단 공정 및 패키징의 TSMC가 거래대금 상위권에 포함됨.\n어플라이드 머티어리얼즈, 램리서치 등 제조 장비사와 샌디스크, 웨스턴디지털, 씨게이트 등 데이터센터 저장장치 업체들의 거래가 활발함.\nGE 버노바(전력망), 시스코(네트워크 장비), 루멘텀(광통신 부품) 등 AI 인프라 전력 및 네트워크 관련 기업의 거래 비중이 확대됨.\nSK하이닉스의 HBM, 삼성전자의 첨단 패키징, 한미반도체의 TC 본더 등 국내 AI 반도체 및 전력 인프라 밸류체인으로의 영향 가능성이 언급됨.",
-      "sector": "설계",
-      "sector_score": 5,
+      "id": "art-1a7576727410a5",
+      "headline": "에테나·레드스톤 상승…스테이블코인과 RWA 시장 커지나",
+      "body": "앰버 그룹의 가상자산 포트폴리오 19개 종목 중 니어프로토콜, 타이코 등 5개 종목이 상승하고 14개 종목이 하락함.\n니어프로토콜(NEAR)은 AI와 블록체인을 결합한 서비스 생태계 확대를 추진하며 4.14% 상승함.\n타이코(TAIKO)는 영지식증명 기반 레이어2 기술을, 레드스톤(REDSTONE)은 블록체인 오라클 인프라 기술을 제공함.\nAI 모델 학습 및 추론을 위한 분산 GPU 컴퓨팅 자원 연결 프로젝트인 아이오넷(IO)은 3.12% 하락함.\nAI 컴퓨팅 인프라 및 분산 연산 자원 수요 증가가 SK하이닉스의 HBM 및 삼성전자의 메모리·파운드리 수요와 간접적으로 연결됨.",
+      "sector": "공정",
+      "sector_score": 3,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T07:56:00+09:00",
+      "created_at": "2027-01-02T08:58:00+09:00",
       "placement": "side",
       "source_name": "Naver News Search",
-      "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839",
+      "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519903",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
-        "AI 반도체*2",
-        "설계*1(body)"
+        "파운드리*3(body)"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
-      "summary_sector": "설계",
+      "summary_sector": "공정",
+      "importance_score": 1,
       "llm_keywords": [
-        "AI 반도체",
-        "거래대금",
-        "AI 인프라",
-        "HBM",
-        "데이터센터"
+        "앰버 그룹",
+        "분산 GPU 컴퓨팅",
+        "니어프로토콜",
+        "아이오넷",
+        "AI 인프라"
       ],
-      "importance_score": 2,
       "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-9679552f6b5451.jpg"
+      "image_url": "assets/thumbs/2027-01-02/art-1a7576727410a5.jpg"
     },
     {
-      "id": "art-0c0328d286ccdf",
-      "headline": "K-반도체 ’HBM 내전’, 2027년 글로벌 1위는 누구 By FinancialPost - Investing.com 한국어",
-      "body": "삼성전자가 HBM 시장 점유율 1위 달성을 목표로 경쟁하고 있음\n2027년 기준 글로벌 HBM 시장의 1위 기업 향방이 주요 쟁점으로 제시됨\nAI 반도체 패권 경쟁의 핵심 요소로 HBM의 역할이 강조됨\n국내 반도체 기업 간의 HBM 주도권 확보를 위한 경쟁 상황을 분석함\n확인된 구체적인 제품 세대, 공정 노드, 출하 일정 등의 기술적 세부 내용은 포함되지 않음",
-      "sector": "소자",
-      "sector_score": 6,
+      "id": "art-a9fcafe8c6f0ea",
+      "headline": "베니스토큰 5%대 급등…AI 프라이버시 코인 다시 뜰까",
+      "body": "베니스토큰(VVV)이 AI 기반 프라이버시 기술 및 탈중앙화 AI 서비스 프로젝트를 바탕으로 5.46% 상승한 4만9620원을 기록함\n에이셔(ATH)가 탈중앙화 물리적 인프라 네트워크(DePIN)와 GPU 컴퓨팅 자원 공급을 연결하는 프로젝트로 5.40% 상승함\n바이낸스 알파 섹터 내 28개 종목 중 상승 종목은 8개에 그쳤으며, 임파서블 클라우드 네트워크(ICNT)가 9.42%로 최대 하락폭을 보임\n파이버스(PIEVERSE)가 5.01% 상승하며 시가총액 약 1조7399억원 규모를 기록함\nAI 모델 학습 및 추론을 위한 GPU 수요 급증으로 인해 대형 클라우드 기업의 대안인 분산형 컴퓨팅 인프라 프로젝트가 주목받음",
+      "sector": "공정",
+      "sector_score": 3,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T07:46:00+09:00",
+      "created_at": "2027-01-02T08:54:00+09:00",
       "placement": "side",
-      "source_name": "Google News RSS",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tdWN4TkpFT1N1bDZhOXRyRXRoQXE1eDVOWFh0dXRZcGlBajRxeFpKaXZEUHR4aE9JX01rdDYyYnozaTdyNG83VmxYNk9YTW1VdHN2VmNmaXlXbmJKOHVBSjU5T0lCSk9rTFgzWGdxZmM?oc=5",
-      "source_note": "Google News search RSS result; original publisher link is retained where available.",
-      "raw_source_type": "rss",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519902",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
       "matched_keywords": [
-        "HBM*3"
+        "파운드리*3(body)"
       ],
       "summary_method": "llm",
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
-      "summary_sector": "소자",
+      "summary_sector": "공정",
+      "importance_score": 1,
       "llm_keywords": [
-        "HBM",
-        "삼성전자",
-        "AI 반도체"
+        "베니스토큰",
+        "에이셔",
+        "DePIN",
+        "GPU 컴퓨팅",
+        "바이낸스 알파"
       ],
-      "importance_score": 2,
       "publication_mode": "summary",
-      "image_url": "assets/thumbs/2027-01-02/art-0c0328d286ccdf.jpg"
+      "image_url": "assets/thumbs/2027-01-02/art-a9fcafe8c6f0ea.jpg"
+    },
+    {
+      "id": "art-d277c4d310a72b",
+      "headline": "[2027 세계 경제안보 질서 대전환⑥] 미국과 중국, 서로 등 돌릴수록 한...",
+      "body": "제공된 텍스트에 구체적인 반도체 관련 사실이나 뉴스 내용이 포함되어 있지 않음\n기사 본문 없이 제목과 매체 정보, 저작권 공지사항만 확인됨\n미국과 중국의 경제안보 질서 변화에 관한 기획 시리즈의 일부로 추정됨\n구체적인 기술, 제품, 투자, 일정 등의 세부 정보가 누락됨\n분석 가능한 실질적인 반도체 산업 데이터가 없음",
+      "sector": "신제품/발표",
+      "sector_score": 2,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T06:06:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.g-enews.com/view.php?ud=202701011627589764fbbec65dfb_1",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "AI 서버*2(body)"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "신제품/발표",
+      "importance_score": 1,
+      "llm_keywords": [
+        "경제안보",
+        "미중갈등"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-d277c4d310a72b.jpg"
     },
     {
       "id": "art-d312a3c4da09f8",
@@ -1695,12 +1766,12 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "설계",
-      "importance_score": 1,
       "llm_keywords": [
         "HBM",
         "AI 가속기",
         "미중 관계"
       ],
+      "importance_score": 1,
       "publication_mode": "summary"
     },
     {
@@ -1725,14 +1796,46 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "소자",
-      "importance_score": 1,
       "llm_keywords": [
         "AI 특수",
         "HBM",
         "변압기"
       ],
+      "importance_score": 1,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-457080fb9cebaf.jpg"
+    },
+    {
+      "id": "art-0edab8dd4d30f7",
+      "headline": "[재계 핫이슈] 최태원과 젠슨 황의 ‘동맹의 역설’…이재용의 HBM 역전 기회",
+      "body": "최태원 SK 회장과 젠슨 황 엔비디아 CEO의 협력 관계를 다룸\n삼성전자 이재용 회장의 HBM 시장 역전 가능성을 언급함\nSK와 엔비디아의 동맹 관계가 삼성전자에 미치는 영향이 분석됨\n제공된 텍스트 내에 구체적인 기술 사양, 수치, 일정 등 세부 내용은 확인되지 않음\nHBM 공급망 내 주요 기업 간의 역학 관계를 중심으로 서술됨",
+      "sector": "소자",
+      "sector_score": 6,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-01T19:12:55+09:00",
+      "placement": "side",
+      "source_name": "Google News RSS",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aUVBsVzRMUmdkd256V2NnTlhMLXN5aXpoUzBpRm1aSGttelJzNDZ5ZEZpdW5SbWZBOTVIV1dNS1JvcmhpRzhfWHBIMzdpXzhnZjhjRFoybnBZN29VeWstYkFETEFYTFNOYklB0gFvQVVfeXFMUGxyM0tLUW0xNll0THdFZ3NBUkpscmpXMU5JaE5tcTJLTkxMbW1wVjd6MWNldzBVejR0UlRMeURtSUttUzR1aHB6UVlpSEg4bXBwR1J1bU1EY1BtQWVMMk9WUG1Gc1pVN2pmQU1ybDZj?oc=5",
+      "source_note": "Google News search RSS result; original publisher link is retained where available.",
+      "raw_source_type": "rss",
+      "matched_keywords": [
+        "HBM*3"
+      ],
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "소자",
+      "importance_score": 1,
+      "llm_keywords": [
+        "HBM",
+        "엔비디아",
+        "SK하이닉스",
+        "삼성전자"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-0edab8dd4d30f7.jpg"
     },
     {
       "id": "art-657a295cf4ee5f",
@@ -1757,11 +1860,11 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 1,
       "llm_keywords": [
         "미북관계",
         "쿠바공습"
       ],
+      "importance_score": 1,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-657a295cf4ee5f.jpg"
     },
@@ -1789,7 +1892,6 @@
       "summary_model": "gemma-4-31b-it",
       "summary_version": 5,
       "summary_sector": "실적/투자/정책/인사",
-      "importance_score": 1,
       "llm_keywords": [
         "한국은행",
         "금융통화위원회",
@@ -1797,30 +1899,43 @@
         "세종 이전",
         "인사"
       ],
+      "importance_score": 1,
       "publication_mode": "summary",
       "image_url": "assets/thumbs/2027-01-02/art-b9fe11111e30be.jpg"
     },
     {
-      "id": "art-0edab8dd4d30f7",
-      "headline": "[재계 핫이슈] 최태원과 젠슨 황의 ‘동맹의 역설’…이재용의 HBM 역전 기회",
-      "body": "[재계 핫이슈] 최태원과 젠슨 황의 ‘동맹의 역설’…이재용의 HBM 역전 기회 펜앤마이크",
-      "sector": "소자",
-      "sector_score": 6,
+      "id": "art-1584062942bafc",
+      "headline": "스마트폰 넘어 냉장고·세탁기까지… 샤오미, 인도서 삼성·LG에 도전",
+      "body": "샤오미가 내년 인도 시장 내 스마트홈 브랜드 '미지아'의 에어컨, 냉장고, 세탁기 제품군 확대를 위해 현지 제조업체와 생산 협의를 진행 중이다.\n카운터포인트리서치는 메모리 반도체 가격 상승에 따른 스마트폰 가격 인상 등의 영향으로 올해 인도 스마트폰 출하량이 전년 대비 17% 감소한 것으로 추산했다.\n하이얼은 내년 인도 내 에어컨 연간 생산능력을 최소 100만대 늘리고 냉장고와 세탁기 생산능력을 20~30% 확대할 계획이다.\n삼성전자는 인도 내 전자레인지 신제품 출시를 중단하고, 에어컨 일부 모델을 외부 위탁생산(OEM) 방식으로 전환하여 수익성 개선을 추진한다.\nLG전자는 인도 스리시티에 약 500억루피를 투자해 세 번째 생산기지를 구축하며, 내년 1월 에어컨 및 컴프레서 양산을 시작으로 품목을 확대한다.",
+      "sector": "신제품/발표",
+      "sector_score": 5,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T19:12:55+09:00",
+      "created_at": "2027-01-01T11:08:00+09:00",
       "placement": "side",
-      "source_name": "Google News RSS",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aUVBsVzRMUmdkd256V2NnTlhMLXN5aXpoUzBpRm1aSGttelJzNDZ5ZEZpdW5SbWZBOTVIV1dNS1JvcmhpRzhfWHBIMzdpXzhnZjhjRFoybnBZN29VeWstYkFETEFYTFNOYklB0gFvQVVfeXFMUGxyM0tLUW0xNll0THdFZ3NBUkpscmpXMU5JaE5tcTJLTkxMbW1wVjd6MWNldzBVejR0UlRMeURtSUttUzR1aHB6UVlpSEg4bXBwR1J1bU1EY1BtQWVMMk9WUG1Gc1pVN2pmQU1ybDZj?oc=5",
-      "source_note": "Google News search RSS result; original publisher link is retained where available.",
-      "raw_source_type": "rss",
+      "source_name": "Naver News Search",
+      "source_url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734344",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
       "matched_keywords": [
-        "HBM*3"
+        "출시*3(body)",
+        "신제품*2(body)"
       ],
-      "importance_score": 5,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
+      "summary_method": "llm",
+      "summary_model": "gemma-4-31b-it",
+      "summary_version": 5,
+      "summary_sector": "신제품/발표",
+      "importance_score": 1,
+      "llm_keywords": [
+        "샤오미",
+        "인도 가전시장",
+        "삼성전자",
+        "LG전자",
+        "하이얼"
+      ],
+      "publication_mode": "summary",
+      "image_url": "assets/thumbs/2027-01-02/art-1584062942bafc.jpg"
     },
     {
       "id": "art-0206df5769139d",
@@ -1845,44 +1960,21 @@
       "importance_method": "keyword"
     },
     {
-      "id": "art-e285d0b109e64d",
-      "headline": "SK하이닉스 , 21조원 노광장비 확보…AI 메모리 수요 자신감",
-      "body": "바차트는 SK하이닉스 의 실적 성장과 재무 여력, HBM 시장에서의 경쟁력이 대규모 설비투자를 뒷받침하는 주요 요인이라고 분석했다. ◇ HBM 4E 조기 양산…차세대 AI 반도체 시장 대응 SK하이닉스 는 용인 반도체...",
-      "sector": "공정",
+      "id": "art-0f7e4d67be8ca6",
+      "headline": "“HBM 가격 2배 뛴다”..엔비디아, 독주 흔들리나(?)",
+      "body": "AI 데이터센터 투자 가 이어지면서 내년 HBM 평균 판매가격이 올해보다 두 배 이상 오를 것이라는 전망이... 아직 삼성전자 와 SK하이닉스 를 위협할 수준의 대량 생산능력을 확보했다고 보기는 어렵지만, 기술과...",
+      "sector": "소자",
       "sector_score": 6,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T12:16:00+09:00",
+      "created_at": "2027-01-01T10:46:00+09:00",
       "placement": "side",
       "source_name": "Naver News Search",
-      "source_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99579",
+      "source_url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63596",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
-        "노광*3"
-      ],
-      "importance_score": 5,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
-    },
-    {
-      "id": "art-e2e6b46d544642",
-      "headline": "[2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다",
-      "body": "[2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다 더트래커",
-      "sector": "소자",
-      "sector_score": 12,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T10:37:52+09:00",
-      "placement": "side",
-      "source_name": "Google News RSS",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Hb1ctM1RSOXpiaU5rZFFuQ0Q1N2dYT1F4Nl9OVGw3N1NFMWJ2eTllOURSMGdLSDdmSHZaRE5xNVRKZlByYXZ0Tk5meWxZUDI0NU10YkNBOVc?oc=5",
-      "source_note": "Google News search RSS result; original publisher link is retained where available.",
-      "raw_source_type": "rss",
-      "matched_keywords": [
-        "D램*3",
         "HBM*3"
       ],
       "importance_score": 5,
@@ -1890,24 +1982,90 @@
       "importance_method": "keyword"
     },
     {
-      "id": "art-b9753bb044cf44",
-      "headline": "에이직랜드, SK하이닉스·파두 수주 결실…흑전 눈앞",
-      "body": "에이직랜드는 고객사가 개발한 반도체를 파운드리 공정에 맞게 설계하고 생산 발주부터 패키징 , 검사, 완제품 공급까지 맡는 디자인하우스다. 2023년 11월 코스닥 상장 당시 세계 최대 파운드리 기업인 대만 TSMC 와의...",
+      "id": "art-32a4db74b1ca40",
+      "headline": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’",
+      "body": "2027년에는 차세대 고대역폭메모리( HBM 4)를 중심으로 수출액이 28.8% 증가한 6천700억 달러에 이를 것으로 예상됐다. 한국 반도체 산업협회는 AI 산업의 성장 지속성에 대한 우려에도 불구하고 글로벌 빅테크들이 시장...",
       "sector": "실적/투자/정책/인사",
       "sector_score": 4,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T08:02:00+09:00",
+      "created_at": "2027-01-02T09:06:00+09:00",
       "placement": "side",
       "source_name": "Naver News Search",
-      "source_url": "https://news.dealsitetv.com/articles/180747",
+      "source_url": "https://kidd.co.kr/news/248664",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
-        "수주*2"
+        "투자*2"
       ],
       "importance_score": 4,
+      "publication_mode": "headline",
+      "importance_method": "keyword"
+    },
+    {
+      "id": "art-37d157676db36f",
+      "headline": "두산行 앞둔 SK 실트론, 1.5조 차환 여력 확보…신용도는 시험대",
+      "body": "SiC 청산에 부채비율 282% SK 실트론 자체 재무건전성도 악화됐다 .반도체 웨이퍼 증설 투자 로 차입금이... SK 실트론은 세계 실리콘 웨이퍼 시장에서 4~5위권이며 전체 매출의 절반가량을 삼성전자 와 SK하이닉스 에서...",
+      "sector": "실적/투자/정책/인사",
+      "sector_score": 3,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T08:10:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.bloter.net/news/articleView.html?idxno=683019",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "증설*3(body)"
+      ],
+      "importance_score": 3,
+      "publication_mode": "headline",
+      "importance_method": "keyword"
+    },
+    {
+      "id": "art-c2f15501f87bfc",
+      "headline": "연준 독립성 흔들리고 국채시장까지 위기…월가가 경고한 금융충격",
+      "body": "AI 투자 확대가 이어지면 삼성전자 와 SK하이닉스 등 메모리 반도체 기업, 한미반도체 등 후공정 장비 기업이 수혜를 기대할 수 있다. AI 데이터센터 증설 이 지속되면 HD현대일렉트릭과 LS ELECTRIC 등 전력 인프라 기업에도...",
+      "sector": "실적/투자/정책/인사",
+      "sector_score": 3,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T08:04:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519888",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "증설*3(body)"
+      ],
+      "importance_score": 3,
+      "publication_mode": "headline",
+      "importance_method": "keyword"
+    },
+    {
+      "id": "art-1e54969d2faf52",
+      "headline": "[4% 성장 그늘/下] 韓경제 체질개선 골든타임···구조개혁 박차",
+      "body": "다만 반도체는 수요 확대와 설비 증설 간 시차로 호황과 불황이 반복되는 대표적인 경기순환형 산업이다.... 한은에 따르면 지난해 삼성전자 와 SK하이닉스 의 순대출(저축· 투자 차액) 규모는 363조원으로 2025년(45조원)의...",
+      "sector": "실적/투자/정책/인사",
+      "sector_score": 3,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T08:00:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=647281",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "증설*3(body)"
+      ],
+      "importance_score": 3,
       "publication_mode": "headline",
       "importance_method": "keyword"
     },
@@ -1956,9 +2114,32 @@
       "importance_method": "keyword"
     },
     {
+      "id": "art-1b2cb5edd9f577",
+      "headline": "이상일 용인시장 \"반도체 중심도시 도약\"",
+      "body": "SK하이닉스 첫 번째 팹은 새해 2월 클린룸 장비 반입을 시작하고, 10월에는 용인에서 생산한 HBM 의 세계 시장 수출이 예상된다고 설명했다. 첨단기업 유치도 성과로 제시했다. 세계 2위 반도체 장비업체인...",
+      "sector": "공정",
+      "sector_score": 3,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-01T17:50:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.job-post.co.kr/news/articleView.html?idxno=249005",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "팹*2(body)",
+        "클린룸*1(body)"
+      ],
+      "importance_score": 3,
+      "publication_mode": "headline",
+      "importance_method": "keyword"
+    },
+    {
       "id": "art-88ca791b79bd8a",
       "headline": "이재용·최태원·정의선·구광모...4대그룹, AI 경쟁력 강화에 '올인'",
-      "body": "핵심은 반도체 다. HBM 을 필두도 메모리는 삼성 그룹 전체의 나머지를 합한 것보다 매출과 이익을 많이 창출한다. 그런만큼 설계, 위탁생산(파운드리), 첨단 패키징을 아우르는 반도체 기술리더십을 더욱 강화하는게...",
+      "body": "삼성 그룹 전체의 나머지를 합한 것보다 매출과 이익을 많이 창출한다. 그런만큼 설계, 위탁생산( 파운드리 ), 첨단 패키징을 아우르는 반도체 기술리더십을 더욱 강화하는게 최우선 과제다. 완제품운 모든 전자 ...",
       "sector": "공정",
       "sector_score": 3,
       "sector_method": "keyword",
@@ -2012,6 +2193,51 @@
       "placement": "side",
       "source_name": "Naver News Search",
       "source_url": "https://www.hankyung.com/article/2026123130196",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "증설*3(body)"
+      ],
+      "importance_score": 3,
+      "publication_mode": "headline",
+      "importance_method": "keyword"
+    },
+    {
+      "id": "art-eba7e447a6a1ac",
+      "headline": "[신년인터뷰] 이상일 용인특례시장 \"반도체 결실, 시민 일상에 스민다\"",
+      "body": "2월 SK하이닉스 1기 팹 클린룸에 장비 반입이 시작되면서 본격적인 가동 준비에 들어가고, 그 해 10월에는 HBM 수출이 시작될 것으로 보인다. 이동·남사읍 삼성전자...",
+      "sector": "공정",
+      "sector_score": 3,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-01T16:26:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "http://www.breaknews.com/1266319",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "팹*2(body)",
+        "클린룸*1(body)"
+      ],
+      "importance_score": 3,
+      "publication_mode": "headline",
+      "importance_method": "keyword"
+    },
+    {
+      "id": "art-d9841ee5b8ebdd",
+      "headline": "12월 반도체 수출, 車 1년 치 넘었다···韓 연수출 첫 1조달러 시대",
+      "body": "AI 데이터센터용 고대역폭메모리( HBM ) 수요가 늘고 D램 가격까지 뛰면서 메모리 반도체 수출액만... 정부는 '2027년 경제정책방향'에서 삼성전자 평택공장과 SK하이닉스 청주공장 증설로 올해 반도체 수출 물량이...",
+      "sector": "실적/투자/정책/인사",
+      "sector_score": 3,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-01T16:26:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426166",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
@@ -2111,135 +2337,24 @@
       "importance_method": "keyword"
     },
     {
-      "id": "art-da7111b6d91491",
-      "headline": "\"본전만 와도 좋겠다\"…삼전 개미들 주목할 '반등 카드' [강경주의 테크...",
-      "body": "지난해 상반기 주가를 밀어 올린 동력은 AI 데이터센터 증설 경쟁에 따른 메모리 반도체 공급 부족... 움직임도 투자 심리를 위축시켰다는 평가다. 지난해 5월 하순 삼성전자 와 SK하이닉스 를 기초자산으로 한...",
-      "sector": "실적/투자/정책/인사",
-      "sector_score": 3,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T09:01:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://www.hankyung.com/article/2026123134566",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "증설*3(body)"
-      ],
-      "importance_score": 3,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
-    },
-    {
-      "id": "art-c76dfc8898ce26",
-      "headline": "'반도체와 통합' 하나 된 힘, 미래로[2027 대도약 전남광주①]",
-      "body": "삼성전자 와 SK하이닉스 가 호남에 반도체 생산 시설(팹)을 2기씩, 모두 4기 건설한다는 초대형 투자 계획이... 기업 투자 현장에서도 나타났다. 글로벌 반도체 후공정 기업인 앰코테크놀로지코리아의 광주공장 증설 을...",
+      "id": "art-95bb7c0affd645",
+      "headline": "삼성 · SK 中 공장, 가동해도 고도화엔 제약…첨단공정 韓·美 이전 압박...",
+      "body": "업체의 증설 과 기술 고도화 속도가 둔화할 수 있다는 전망이다. CXMT(창신메모리)와 YMTC(양쯔메모리) 등 중국 업체의 범용 D램·낸드 생산 확대가 늦어지면 삼성전자 와 SK하이닉스 에는 글로벌 공급 경쟁을 완화할 기회가 될...",
       "sector": "공정",
-      "sector_score": 3,
+      "sector_score": 2,
       "sector_method": "keyword",
       "category": "news",
       "trust": "medium",
-      "created_at": "2027-01-01T09:00:00+09:00",
+      "created_at": "2027-01-02T08:00:00+09:00",
       "placement": "side",
       "source_name": "Naver News Search",
-      "source_url": "https://www.newsis.com/view/NISX20261229_0003927449",
+      "source_url": "https://view.asiae.co.kr/article/2026122816240270441",
       "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
       "raw_source_type": "api",
       "matched_keywords": [
-        "팹*2(body)",
-        "공정*1(body)"
+        "공정*1"
       ],
-      "importance_score": 3,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
-    },
-    {
-      "id": "art-d453dab639970f",
-      "headline": "삼전닉스, 호황 정점 앞두고 '현금 배분' 시험대",
-      "body": "거둔 삼성전자 와 SK하이닉스 가 2027년 현금 배분 시험대에 오른다. 2026 회계연도 기준 두 회사의 주주환원 합산 규모는 약 200조원 안팎이다. 여기에 상한 없는 성과급 경쟁과 평택·용인 증설 투자 까지 맞물렸다....",
-      "sector": "실적/투자/정책/인사",
-      "sector_score": 3,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T09:00:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510673",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "증설*3(body)"
-      ],
-      "importance_score": 3,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
-    },
-    {
-      "id": "art-6e4a38b01c7abd",
-      "headline": "[신년사] 이상일 용인특례시장",
-      "body": "삼성전자 나 SK하이닉스 가 천문학적 규모의 투자 를 하고, 여러 분야 첨단기업과 중소기업, 창업기업이... 평창배수지의 용량 증설 을 추진하는 등 상수도 용량을 확충하고, 2040 용인시 하수도정비기본계획에 반영된...",
-      "sector": "실적/투자/정책/인사",
-      "sector_score": 3,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T08:30:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510764",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "증설*3(body)"
-      ],
-      "importance_score": 3,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
-    },
-    {
-      "id": "art-89ff0f8c0eecd2",
-      "headline": "40대 회장·30대 상무…2027년 젊어진 재계, 안팎 난제 마주한다",
-      "body": "1일 재계에 따르면 지난해 말 단행된 주요 대기업 인사 의 두드러진 특징은 차세대 리더의 약진이다.... 반도체 업계에서 촉발된 성과급 갈등까지 더해지면서 연공서열에 기반한 임금·직급 체계 전반을 재설계하는...",
-      "sector": "실적/투자/정책/인사",
-      "sector_score": 3,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T08:01:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://www.sedaily.com/article/20133164?ref=naver",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "인사*3(body)"
-      ],
-      "importance_score": 3,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
-    },
-    {
-      "id": "art-f1e1a6d17278fc",
-      "headline": "생산기지 넘어 글로벌 사업거점으로…한국 기업, 해외사업 전략 바꾼다",
-      "body": "삼성전자 도 미국 내 반도체 사업을 확대하고 있다. 텍사스주 테일러 파운드리 공장을 중심으로 첨단 반도체 생산기반을 구축하는 데 이어 미국 내 투자 규모를 최대 1330억달러로 확대하는 계획을 발표했다. 추가...",
-      "sector": "공정",
-      "sector_score": 3,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T08:00:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://www.press9.kr/news/articleView.html?idxno=91186",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "파운드리*3(body)"
-      ],
-      "importance_score": 3,
+      "importance_score": 2,
       "publication_mode": "headline",
       "importance_method": "keyword"
     },
@@ -2260,6 +2375,28 @@
       "raw_source_type": "api",
       "matched_keywords": [
         "웨이퍼*2(body)"
+      ],
+      "importance_score": 2,
+      "publication_mode": "headline",
+      "importance_method": "keyword"
+    },
+    {
+      "id": "art-4ba0dc31157418",
+      "headline": "[리더십] '기술통' 황상준, 전영현 바통 이어받다…삼성전자 메모리 패...",
+      "body": "반도체 업계에서는 개발과 사업을 한 손에 쥔 황 사장의 체제가 HBM 4에서 검증한 공정 경쟁력을 HBM 4E로 잇는 데 유리할 것으로 내다보고 있다. 다만 공급 부족이 이어지는 국면에서 증산 속도와 고객 대응을 동시에...",
+      "sector": "소자",
+      "sector_score": 2,
+      "sector_method": "keyword",
+      "category": "news",
+      "trust": "medium",
+      "created_at": "2027-01-02T06:00:00+09:00",
+      "placement": "side",
+      "source_name": "Naver News Search",
+      "source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309718",
+      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
+      "raw_source_type": "api",
+      "matched_keywords": [
+        "메모리*1"
       ],
       "importance_score": 2,
       "publication_mode": "headline",
@@ -2308,63 +2445,19 @@
       "importance_score": 2,
       "publication_mode": "headline",
       "importance_method": "keyword"
-    },
-    {
-      "id": "art-a9068a71b20d34",
-      "headline": "신년 K증시 \"1월 '반등'·7월 '고비'…관건은 '메모리값·外人'\"",
-      "body": "단기적으로는 연초까지 수출 호조가 이어지겠지만, 장기적으로는 빅테크의 설비 투자 속도 조절과 맞물려... 삼성전자 와 SK하이닉스 는 올해 코스피 순이익 전망치의 75.9%를 차지하고 있는 가운데, 코스피 시가총액을...",
-      "sector": "소자",
-      "sector_score": 2,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T09:00:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201472",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "메모리*1"
-      ],
-      "importance_score": 2,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
-    },
-    {
-      "id": "art-63281f07c5f276",
-      "headline": "용인특례시 이상일 시장, \"새해에도 새 역사 만들 것\"",
-      "body": "SK하이닉스 용인반도체클러스터는 오는 2월 첫 클린룸 장비를 반입하고 10월께 용인에서 생산한 고대역폭메모리( HBM )를 수출할 것으로 예상된다. 세계 4대 반도체 장비업체의 용인 진출이 예정된 가운데 2023년부터...",
-      "sector": "공정",
-      "sector_score": 1,
-      "sector_method": "keyword",
-      "category": "news",
-      "trust": "medium",
-      "created_at": "2027-01-01T12:08:00+09:00",
-      "placement": "side",
-      "source_name": "Naver News Search",
-      "source_url": "https://www.metroseoul.co.kr/article/20261231500346",
-      "source_note": "Use official Naver Developers Search API. Store title/link/date/snippet, then summarize with source_url.",
-      "raw_source_type": "api",
-      "matched_keywords": [
-        "클린룸*1(body)"
-      ],
-      "importance_score": 1,
-      "publication_mode": "headline",
-      "importance_method": "keyword"
     }
   ],
   "community_items": [
     {
       "id": "art-eef5a2d9d33e41",
       "headline": "손정의, 천재적 투자와 위험한 베팅",
-      "body": "손정의 회장의 투자 이력과 ARM 중심의 AI 전략을 다룸.\n2017년 비전펀드 출범과 2023년 ARM 나스닥 재상장을 언급함.\nARM, 소프트뱅크, OpenAI, 스타게이트 프로젝트가 포함됨.\n투자 성공과 실패가 공존하는 위험한 베팅이라는 관점을 보임.\n전반적으로 손정의의 투자 행보에 대해 분석적인 톤을 유지함.",
+      "body": "손정의 회장의 투자 이력과 Arm 인수를 통한 전략을 분석합니다.\n2017년 Arm 인수와 2023년 나스닥 재상장 과정을 구체적으로 언급합니다.\n2025년 스타게이트 AI 인프라 프로젝트와 OpenAI 관련 계획을 제시합니다.\n천재적인 투자 감각과 위험한 베팅이라는 양면적 시각을 보여줍니다.\nArm의 설계 역량을 기반으로 한 AI 생태계 확장에 주목하는 톤입니다.",
       "sector": "실적/투자/정책/인사",
       "sector_score": 6,
       "sector_method": "keyword",
       "category": "community",
       "trust": "low",
-      "created_at": "2027-01-02T07:36:08+09:00",
+      "created_at": "2027-01-02T10:00:33+09:00",
       "source_name": "Naver Cafe · 재키피디아",
       "source_url": "https://cafe.naver.com/jackiepedia/413",
       "source_note": "Official Naver Cafe Search API for practitioner discussion and sentiment tracking.",
@@ -2376,147 +2469,110 @@
       "community_origin": "domestic",
       "community_name": "재키피디아",
       "date_is_estimated": true,
-      "collected_at": "2027-01-02T07:36:08+09:00",
+      "collected_at": "2027-01-02T10:00:33+09:00",
       "community_score": 5,
       "priority_reasons": [
         "설계 주제",
         "프론티어 기업"
       ],
-      "topic": "손정의의 ARM 투자 및 AI 전략",
-      "reaction_summary": "손정의의 ARM 투자와 AI 인프라 전략에 대해 분석함.",
+      "topic": "소프트뱅크의 Arm 투자 및 AI 전략",
+      "reaction_summary": "Arm 인수를 중심으로 한 손정의 회장의 AI 투자 전략에 대해 분석합니다.",
       "community_rank": 1,
       "summary_method": "llm",
       "summary_version": 5,
       "llm_image_post": false
     },
     {
-      "id": "art-ca292bf2278ce6",
-      "headline": "속보) 삼전 HBM4 퀄테 실패 작성한 \"한보라 기자님\" 빤스런 - 주식",
-      "body": "삼성전자 HBM4 퀄테스트 실패 보도와 관련된 논란을 공유함.\n특정 기자의 보도 내용과 이에 반박하는 전문가의 주장을 언급함.\n삼성전자와 HBM4라는 구체적인 기업 및 제품이 등장함.\n보도 내용의 진위 여부에 대해 의문을 제기하는 분위기임.\n작성자는 해당 보도 이후 기자의 태도에 대해 부정적인 뉘앙스를 보임.",
-      "sector": "",
-      "sector_score": 0,
+      "id": "art-59018b6ba15285",
+      "headline": "엔비디아 독점 시대 끝나나? 엔디비아 주가전망 구글 TPU와 AMD의 반....",
+      "body": "엔비디아의 AI 반도체 독점 체제가 변화할 가능성을 제기함.\n구글의 TPU와 AMD가 고성능 AI 반도체 시장에서 경쟁하고 있음을 언급함.\n해당 칩들에 HBM(고대역폭 메모리)이 필수적으로 사용된다는 점을 설명함.\n경쟁 심화가 메모리 반도체 기업들에게 새로운 고객 확보 기회가 될 수 있다고 분석함.\n시장 변화에 따른 주가 전망과 산업 구조 변화에 주목하는 분석적 톤을 보임.",
+      "sector": "실적/투자/정책/인사",
+      "sector_score": 2,
       "sector_method": "keyword",
       "category": "community",
       "trust": "low",
-      "created_at": "2027-01-02T07:36:30+09:00",
-      "source_name": "FMKorea",
-      "source_url": "https://www.fmkorea.com/9081919348",
-      "source_note": "Discover public FMKorea links through the official Naver Web Search API because FMKorea disallows generic bots on native search paths.",
+      "created_at": "2027-01-02T00:00:00+09:00",
+      "source_name": "Naver Cafe · Naver Cafe",
+      "source_url": "https://blog.naver.com/kkkym-/224537933890",
+      "source_note": "Korean commentary and practitioner notes. Moved to the community pool so it is ranked and summarized with the other community posts, never as newsroom copy.",
       "raw_source_type": "community",
-      "matched_keywords": [],
-      "community_origin": "domestic",
-      "community_name": "에펨코리아",
-      "date_is_estimated": true,
-      "collected_at": "2027-01-02T07:36:30+09:00",
-      "has_image": false,
-      "community_score": 4,
-      "priority_reasons": [
-        "첨단 기술",
-        "구체적 논점"
+      "matched_keywords": [
+        "주가*1"
       ],
-      "topic": "삼성전자 HBM4 퀄테스트 논란",
-      "reaction_summary": "삼성전자 HBM4 퀄테스트 실패 보도의 진위 여부를 두고 논란이 있음.",
+      "community_origin": "domestic",
+      "community_name": "Naver Cafe",
+      "community_score": 5,
+      "priority_reasons": [
+        "설계 주제",
+        "프론티어 기업"
+      ],
+      "topic": "AI 반도체 경쟁 및 HBM 시장 전망",
+      "reaction_summary": "AI 반도체 경쟁 심화가 메모리 기업에 기회가 될 것이라는 분석임.",
       "community_rank": 2,
       "summary_method": "llm",
       "summary_version": 5,
       "llm_image_post": false
     },
     {
-      "id": "art-b51f36ebaa81ff",
-      "headline": "돈 있어도 못 쓰는 AI 나왔다…오픈AI가 꺼내 든 '섬뜩한 룰'",
-      "body": "AI 모델 기업들이 고부가가치 산업에서 수익을 나누는 구조로 변화할 것이라 주장함.\n신약 개발, 에너지, 금융, 반도체 설계 분야의 IP 및 성과 기반 과금을 언급함.\n오픈AI를 비롯한 빅테크 기업들의 실적 발표 방식 변화를 시사함.\n단순 구독 모델에서 벗어난 새로운 과금 체계의 필요성을 강조함.\n미래 수익 구조에 대한 전망을 제시하는 분석적인 톤임.",
+      "id": "art-a4d75c60b709cb",
+      "headline": "구글 TPU 오픈 AI 할라페뇨 총정리 2027 AI 반도체 탈엔비디아 경쟁 3가....",
+      "body": "빅테크 기업들의 '탈엔비디아'를 위한 자체 AI 칩 개발 동향을 정리함.\n구글 TPU, 오픈AI 할라페뇨, 메타 MTIA 등의 ASIC 출하량 증가를 언급함.\n이러한 흐름이 삼성전자와 SK하이닉스 등 국내 메모리 기업에 미칠 영향을 강조함.\n2027년까지의 AI 반도체 경쟁 구도 변화를 전망함.\n자체 칩 생태계 확장이 국내 기업에 기회가 될 수 있다는 긍정적 기대감을 보임.",
       "sector": "설계",
-      "sector_score": 4,
+      "sector_score": 6,
       "sector_method": "keyword",
       "category": "community",
       "trust": "low",
-      "created_at": "2027-01-02T07:36:08+09:00",
-      "source_name": "Naver Cafe · 쁘띠리치 김운아와 함께하는 재린스라이프",
-      "source_url": "https://cafe.naver.com/jaerinslife/184718",
-      "source_note": "Official Naver Cafe Search API for practitioner discussion and sentiment tracking.",
+      "created_at": "2027-01-02T00:00:00+09:00",
+      "source_name": "Naver Cafe · Naver Cafe",
+      "source_url": "https://blog.naver.com/happygem73/224540090753",
+      "source_note": "Korean commentary and practitioner notes. Moved to the community pool so it is ranked and summarized with the other community posts, never as newsroom copy.",
       "raw_source_type": "community",
       "matched_keywords": [
-        "IP*3(body)",
-        "설계*1(body)"
+        "ASIC*2(body)",
+        "AI 반도체*2"
       ],
       "community_origin": "domestic",
-      "community_name": "쁘띠리치 김운아와 함께하는 재린스라이프",
-      "date_is_estimated": true,
-      "collected_at": "2027-01-02T07:36:08+09:00",
-      "community_score": 4,
+      "community_name": "Naver Cafe",
+      "community_score": 5,
       "priority_reasons": [
-        "설계 주제"
+        "설계 주제",
+        "프론티어 기업"
       ],
-      "topic": "AI 모델 기업의 반도체 설계 수익 구조 변화",
-      "reaction_summary": "AI 기업들이 반도체 설계 등 고부가가치 산업의 수익 공유 모델로 전환할 것으로 전망함.",
+      "topic": "빅테크 자체 AI 칩 개발 및 메모리 영향",
+      "reaction_summary": "빅테크의 자체 칩 개발 가속화가 국내 메모리 기업에 긍정적 영향을 줄 것으로 전망함.",
       "community_rank": 3,
       "summary_method": "llm",
       "summary_version": 5,
       "llm_image_post": false
     },
     {
-      "id": "art-bf4b41f8c052b5",
-      "headline": "[261229]모닝 브리핑-LG CNS 침해·금융권 PQC·CU스쿨·삼성 협력사·RTX 5090 유출",
-      "body": "LG CNS, 금융권 PQC, 삼성 협력사 등 다양한 IT 이슈를 브리핑함.\n가상자산 지갑 설계 및 심사 기준 강화 내용을 포함함.\n삼성전자와 엔비디아의 RTX 5090 유출 건이 언급됨.\n여러 단신을 나열하는 정보 전달 중심의 구성임.\n정보 공유이며 뚜렷한 긍정/부정 반응은 보이지 않음.",
-      "sector": "설계",
-      "sector_score": 4,
+      "id": "art-756f4ed3bca549",
+      "headline": "1981~1990년은메모리 반도체 ·PC 대중화, 일본 자산버블과 소부장·정밀제조 전....",
+      "body": "1980년대 메모리 반도체와 PC 대중화 시기의 산업 환경을 설명합니다.\nTCP/IP 표준화와 인터넷 확산이 현대 네트워크의 틀을 잡았다고 언급합니다.\n미국의 통상 압력 속에서 반도체 제조 및 설계 역량 재건 노력을 다룹니다.\n유럽의 단일시장 통합 등 글로벌 정치 경제적 변화를 함께 서술합니다.\n정보 공유이며 뚜렷한 긍정/부정 반응은 보이지 않음",
+      "sector": "소자",
+      "sector_score": 2,
       "sector_method": "keyword",
       "category": "community",
       "trust": "low",
-      "created_at": "2027-01-02T07:36:08+09:00",
-      "source_name": "Naver Cafe · IT Pro 홀인원",
-      "source_url": "https://cafe.naver.com/itpewithciobiz/62332",
+      "created_at": "2027-01-02T10:00:33+09:00",
+      "source_name": "Naver Cafe · 실록 한국격동100년",
+      "source_url": "https://cafe.naver.com/100historyofkorea/3530",
       "source_note": "Official Naver Cafe Search API for practitioner discussion and sentiment tracking.",
       "raw_source_type": "community",
       "matched_keywords": [
-        "IP*3(body)",
-        "설계*1(body)"
+        "메모리*1"
       ],
       "community_origin": "domestic",
-      "community_name": "IT Pro 홀인원",
+      "community_name": "실록 한국격동100년",
       "date_is_estimated": true,
-      "collected_at": "2027-01-02T07:36:08+09:00",
-      "community_score": 4,
-      "priority_reasons": [
-        "설계 주제",
-        "프론티어 기업"
-      ],
-      "topic": "IT 및 반도체 관련 모닝 브리핑",
-      "reaction_summary": "삼성 협력사 및 RTX 5090 유출 등 IT 업계의 최신 단신을 공유함.",
-      "community_rank": 4,
-      "summary_method": "llm",
-      "summary_version": 5,
-      "llm_image_post": false
-    },
-    {
-      "id": "art-1b7b876b8771fa",
-      "headline": "한일 소부장 기업이 실제로 활용할 수 있는협력 모델과 정책·현장 해법",
-      "body": "한일 소재·부품·장비 기업 간의 실질적인 협력 모델과 정책적 해법을 제시함.\n설계 코드는 유지하되 한국 수요처의 양산 및 파일럿 공정을 활용하는 방안을 다룸.\n반도체, 배터리, 디스플레이, 정밀부품 분야의 공정 단위 책임과 IP 경계 설정을 강조함.\n기술 혼선과 유출 우려를 줄이기 위한 목적 한정형 협력 체계를 제안함.\n정보 공유이며 뚜렷한 긍정/부정 반응은 보이지 않음.",
-      "sector": "설계",
-      "sector_score": 4,
-      "sector_method": "keyword",
-      "category": "community",
-      "trust": "low",
-      "created_at": "2027-01-02T07:36:08+09:00",
-      "source_name": "Naver Cafe · 일본소재부품장비 강소기업",
-      "source_url": "https://cafe.naver.com/japansobuzang/3066",
-      "source_note": "Official Naver Cafe Search API for practitioner discussion and sentiment tracking.",
-      "raw_source_type": "community",
-      "matched_keywords": [
-        "IP*3(body)",
-        "설계*1(body)"
-      ],
-      "community_origin": "domestic",
-      "community_name": "일본소재부품장비 강소기업",
-      "date_is_estimated": true,
-      "collected_at": "2027-01-02T07:36:08+09:00",
+      "collected_at": "2027-01-02T10:00:33+09:00",
       "community_score": 4,
       "priority_reasons": [
         "설계 주제"
       ],
-      "topic": "한일 소부장 협력 모델",
-      "reaction_summary": "한일 소부장 기업의 기술 유출 방지 및 협력 방안에 대한 정보 공유임.",
-      "community_rank": 5,
+      "topic": "반도체 산업의 역사적 재건",
+      "reaction_summary": "1980년대 반도체 산업의 역사적 흐름과 설계 역량 재건 과정을 공유합니다.",
+      "community_rank": 4,
       "summary_method": "llm",
       "summary_version": 5,
       "llm_image_post": false
@@ -2524,7 +2580,7 @@
     {
       "id": "art-77b7a79f3f2845",
       "headline": "중국 규제할수록 대만 전쟁 확정일듯",
-      "body": "미국의 중국 반도체 규제가 강화될수록 대만 전쟁 가능성이 높아질 것이라고 주장함.\n중국의 내수 부진과 수출 규제로 인해 경제적 위기가 심화되고 있음을 언급함.\nASML과 TSMC에 대한 규제가 중국의 미래 먹거리를 파괴하고 있다고 분석함.\n규제로 인해 중국이 극단적인 선택을 할 수밖에 없는 상황이라는 시각을 보임.\n미국의 강경한 규제 정책에 대해 우려 섞인 비판적인 톤을 유지함.",
+      "body": "중국의 핵심 수출 산업 및 반도체 규제가 전쟁 가능성을 높인다고 주장함.\nASML과 TSMC에 대한 규제로 중국의 미래 성장 동력이 파괴되고 있다고 언급함.\nASML, TSMC, 중국 정부가 주요 대상으로 등장함.\n규제 강화가 극단적인 국가 간 갈등으로 이어질 것이라는 우려 섞인 톤임.\n미국 주식 커뮤니티 내에서 지정학적 위기감을 강하게 표출함.",
       "sector": "실적/투자/정책/인사",
       "sector_score": 6,
       "sector_method": "keyword",
@@ -2545,8 +2601,8 @@
         "프론티어 기업"
       ],
       "topic": "중국 반도체 규제와 지정학적 리스크",
-      "reaction_summary": "ASML, TSMC 규제로 인한 중국의 반발과 전쟁 가능성에 대해 우려함.",
-      "community_rank": 6,
+      "reaction_summary": "반도체 규제가 중국을 자극해 전쟁으로 이어질 수 있다는 비관적 전망입니다.",
+      "community_rank": 5,
       "summary_method": "llm",
       "summary_version": 5,
       "llm_image_post": false
@@ -2554,7 +2610,7 @@
     {
       "id": "art-57bd6506b8ee46",
       "headline": "트럼프가 잘못이다~!창신메모리 제재 해야 한다~!",
-      "body": "중국 창신메모리(CXMT)의 HBM 기술 추격 상황을 공유하며 제재 필요성을 주장함.\nCXMT가 5세대 HBM을 양산하며 삼성전자와 SK하이닉스의 턱밑까지 추격했다고 언급함.\n해당 제품이 엔비디아 블랙웰 등에 사용되는 HBM4의 직전 단계 제품이라고 설명함.\n미국 트럼프 전 대통령의 정책 방향에 대해 비판적인 태도를 보임.\n중국의 메모리 기술 성장을 저지해야 한다는 강한 부정적/경계적 톤을 드러냄.",
+      "body": "중국 창신메모리(CXMT)가 5세대 HBM을 양산하며 한국 기업을 턱밑까지 추격했다고 주장함.\n엔비디아 블랙웰에 탑재될 수준의 제품을 개발 중이라는 내용을 공유함.\nCXMT, 삼성전자, SK하이닉스, 엔비디아가 구체적으로 언급됨.\n중국의 기술 추격에 대해 강한 경계심과 함께 제재 필요성을 강조하는 톤임.\n한국 반도체 기업의 경쟁력 약화를 우려하는 시각을 보임.",
       "sector": "소자",
       "sector_score": 2,
       "sector_method": "keyword",
@@ -2576,8 +2632,8 @@
         "첨단 기술"
       ],
       "topic": "중국 CXMT의 HBM 추격과 제재 필요성",
-      "reaction_summary": "CXMT의 HBM 기술 발전에 경계심을 표하며 강력한 제재를 촉구함.",
-      "community_rank": 7,
+      "reaction_summary": "중국의 HBM 기술 추격에 위기감을 느끼며 강력한 제재를 촉구하고 있습니다.",
+      "community_rank": 6,
       "summary_method": "llm",
       "summary_version": 5,
       "llm_image_post": false
@@ -2585,7 +2641,7 @@
     {
       "id": "art-3c6bf2d539d193",
       "headline": "브랜드역사3 : 자이스 능멸과 재기의 역사",
-      "body": "광학 기업 자이스(Zeiss)의 역사와 기술적 재기 과정을 설명함.\nASML의 극자외선(EUV) 노광장비의 핵심인 초정밀 반사경을 자이스가 독점 공급함을 언급함.\n삼성전자, SK하이닉스, TSMC가 모두 이 장비를 사용하고 있다는 사실을 공유함.\n자이스의 대체 불가능한 기술력과 정밀 공정의 중요성을 강조함.\n정보 공유이며 뚜렷한 긍정/부정 반응은 보이지 않음.",
+      "body": "자이스의 브랜드 역사와 초정밀 반사경 제조 능력을 상세히 설명함.\nASML의 EUV 노광장비 핵심 부품을 자이스만이 만들 수 있음을 언급함.\n삼성전자, SK하이닉스, TSMC, ASML, 자이스가 언급됨.\n자이스의 대체 불가능한 기술력에 대해 경외감을 표하는 톤임.\n반도체 미세 공정의 핵심인 광학 기술의 중요성을 강조함.",
       "sector": "공정",
       "sector_score": 3,
       "sector_method": "keyword",
@@ -2605,57 +2661,57 @@
       "priority_reasons": [
         "프론티어 기업"
       ],
-      "topic": "자이스(Zeiss)의 광학 기술과 ASML 협력",
-      "reaction_summary": "ASML EUV 장비의 핵심 부품을 공급하는 자이스의 기술적 위상을 설명함.",
+      "topic": "자이스(Zeiss)의 광학 기술과 반도체 장비",
+      "reaction_summary": "ASML 장비의 핵심인 자이스의 독보적인 기술력에 주목하고 있습니다.",
+      "community_rank": 7,
+      "summary_method": "llm",
+      "summary_version": 5,
+      "llm_image_post": false
+    },
+    {
+      "id": "art-ca292bf2278ce6",
+      "headline": "속보) 삼전 HBM4 퀄테 실패 작성한 \"한보라 기자님\" 빤스런 - 주식",
+      "body": "삼성전자의 HBM4 퀄테스트 실패 보도와 관련된 논란을 공유함.\n특정 기자의 보도 내용과 이에 대한 반박 주장이 대립하고 있음을 언급함.\niM 송명섭 연구위원이 퀄테스트 실패가 사실이 아니라고 주장했다는 내용을 포함함.\n확인되지 않은 루머와 이에 대한 정정 보도 가능성을 다룸.\n정보의 진위 여부를 두고 혼란스러워하며 비판적인 톤을 보임.",
+      "sector": "",
+      "sector_score": 0,
+      "sector_method": "keyword",
+      "category": "community",
+      "trust": "low",
+      "created_at": "2027-01-02T10:00:55+09:00",
+      "source_name": "FMKorea",
+      "source_url": "https://www.fmkorea.com/9081919348",
+      "source_note": "Discover public FMKorea links through the official Naver Web Search API because FMKorea disallows generic bots on native search paths.",
+      "raw_source_type": "community",
+      "matched_keywords": [],
+      "community_origin": "domestic",
+      "community_name": "에펨코리아",
+      "date_is_estimated": true,
+      "collected_at": "2027-01-02T10:00:55+09:00",
+      "has_image": false,
+      "community_score": 3,
+      "priority_reasons": [
+        "첨단 기술",
+        "구체적 논점"
+      ],
+      "topic": "삼성전자 HBM4 퀄테스트 실패 논란",
+      "reaction_summary": "삼성전자 HBM4 퀄테스트 실패 루머와 그에 대한 반박 내용에 주목함.",
       "community_rank": 8,
       "summary_method": "llm",
       "summary_version": 5,
       "llm_image_post": false
     },
     {
-      "id": "art-756f4ed3bca549",
-      "headline": "1981~1990년은메모리 반도체 ·PC 대중화, 일본 자산버블과 소부장·정밀제조 전....",
-      "body": "1981년부터 1990년 사이의 메모리 반도체 및 PC 대중화 역사를 설명함.\nTCP/IP 표준화와 인터넷 확산 등 네트워크의 틀이 잡힌 과정을 언급함.\n반도체 제조 및 설계 역량 재건을 위한 협력 내용을 다룸.\n일본의 자산 버블과 소부장 산업의 관계를 설명함.\n과거의 산업 발전 과정을 서술하는 정보 공유 성격의 글임.",
-      "sector": "소자",
-      "sector_score": 2,
-      "sector_method": "keyword",
-      "category": "community",
-      "trust": "low",
-      "created_at": "2027-01-02T07:36:08+09:00",
-      "source_name": "Naver Cafe · 실록 한국격동100년",
-      "source_url": "https://cafe.naver.com/100historyofkorea/3530",
-      "source_note": "Official Naver Cafe Search API for practitioner discussion and sentiment tracking.",
-      "raw_source_type": "community",
-      "matched_keywords": [
-        "메모리*1"
-      ],
-      "community_origin": "domestic",
-      "community_name": "실록 한국격동100년",
-      "date_is_estimated": true,
-      "collected_at": "2027-01-02T07:36:08+09:00",
-      "community_score": 2,
-      "priority_reasons": [
-        "설계 주제"
-      ],
-      "topic": "80년대 반도체 및 네트워크 역사",
-      "reaction_summary": "과거 반도체 및 네트워크 산업의 발전 과정에 대한 정보 공유이며 뚜렷한 반응은 보이지 않음.",
-      "community_rank": 9,
-      "summary_method": "llm",
-      "summary_version": 5,
-      "llm_image_post": false
-    },
-    {
-      "id": "art-ab9fa88c76d328",
-      "headline": "12월 29일 화요일 정규장 특징주",
-      "body": "12월 29일 정규 시장의 주요 특징주 정보를 공유함.\n서진시스템의 반도체 및 ESS 사업 성장 전망을 언급함.\n위성체 본체 설계 및 제작, 통합 시험 수행 내용을 포함함.\n주가 상승률 등 구체적인 수치와 기업명이 등장함.\n투자 관점에서 시장의 기대감을 전달하는 정보 공유 글임.",
+      "id": "art-b51f36ebaa81ff",
+      "headline": "돈 있어도 못 쓰는 AI 나왔다…오픈AI가 꺼내 든 '섬뜩한 룰'",
+      "body": "AI 모델 기업들의 수익 구조가 고부가가치 산업 중심으로 변화할 것이라 주장합니다.\n반도체 설계, 신약 개발, 에너지, 금융 분야를 주요 타겟으로 언급합니다.\n단순 구독 모델에서 IP 및 성과 기반 과금 방식으로의 전환을 예측합니다.\n오픈AI의 새로운 전략을 '섬뜩한 룰'이라고 표현하며 경계하는 톤입니다.\nAI 기술이 반도체 설계 산업의 수익 배분 방식에 미칠 영향을 분석합니다.",
       "sector": "설계",
       "sector_score": 4,
       "sector_method": "keyword",
       "category": "community",
       "trust": "low",
-      "created_at": "2027-01-02T07:36:08+09:00",
-      "source_name": "Naver Cafe · 또사이선생 실전투자 : 28년 주식 경력 전문가",
-      "source_url": "https://cafe.naver.com/stocktto/16969",
+      "created_at": "2027-01-02T10:00:33+09:00",
+      "source_name": "Naver Cafe · 쁘띠리치 김운아와 함께하는 재린스라이프",
+      "source_url": "https://cafe.naver.com/jaerinslife/184718",
       "source_note": "Official Naver Cafe Search API for practitioner discussion and sentiment tracking.",
       "raw_source_type": "community",
       "matched_keywords": [
@@ -2663,15 +2719,49 @@
         "설계*1(body)"
       ],
       "community_origin": "domestic",
-      "community_name": "또사이선생 실전투자 : 28년 주식 경력 전문가",
+      "community_name": "쁘띠리치 김운아와 함께하는 재린스라이프",
       "date_is_estimated": true,
-      "collected_at": "2027-01-02T07:36:08+09:00",
-      "community_score": 2,
+      "collected_at": "2027-01-02T10:00:33+09:00",
+      "community_score": 4,
       "priority_reasons": [
         "설계 주제"
       ],
-      "topic": "반도체 및 우주항공 관련 특징주",
-      "reaction_summary": "서진시스템 등 반도체 및 우주항공 관련주의 성장 전망에 대한 정보 공유임.",
+      "topic": "AI 모델의 반도체 설계 수익 구조 변화",
+      "reaction_summary": "AI 기업들이 반도체 설계 등 고부가가치 산업에서 성과 기반 수익 모델을 도입할 가능성을 제기합니다.",
+      "community_rank": 9,
+      "summary_method": "llm",
+      "summary_version": 5,
+      "llm_image_post": false
+    },
+    {
+      "id": "art-bf4b41f8c052b5",
+      "headline": "[261229]모닝 브리핑-LG CNS 침해·금융권 PQC·CU스쿨·삼성 협력사·RTX 5090 유출",
+      "body": "LG CNS 침해 사고 및 금융권 PQC 관련 최신 소식을 공유함.\n삼성전자 협력사 동향 및 RTX 5090 유출 정보를 함께 다룸.\n삼성전자와 엔비디아의 제품 및 기업이 언급됨.\n전반적인 IT 업계의 주요 이슈를 요약하여 전달하는 구성임.\n정보 공유이며 뚜렷한 긍정/부정 반응은 보이지 않음.",
+      "sector": "설계",
+      "sector_score": 4,
+      "sector_method": "keyword",
+      "category": "community",
+      "trust": "low",
+      "created_at": "2027-01-02T10:00:33+09:00",
+      "source_name": "Naver Cafe · IT Pro 홀인원",
+      "source_url": "https://cafe.naver.com/itpewithciobiz/62332",
+      "source_note": "Official Naver Cafe Search API for practitioner discussion and sentiment tracking.",
+      "raw_source_type": "community",
+      "matched_keywords": [
+        "IP*3(body)",
+        "설계*1(body)"
+      ],
+      "community_origin": "domestic",
+      "community_name": "IT Pro 홀인원",
+      "date_is_estimated": true,
+      "collected_at": "2027-01-02T10:00:33+09:00",
+      "community_score": 4,
+      "priority_reasons": [
+        "설계 주제",
+        "프론티어 기업"
+      ],
+      "topic": "IT 및 반도체 관련 모닝 브리핑",
+      "reaction_summary": "IT 업계의 다양한 최신 이슈를 요약하여 전달하고 있습니다.",
       "community_rank": 10,
       "summary_method": "llm",
       "summary_version": 5,
